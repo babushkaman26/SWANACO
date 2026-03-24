@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us — SWACO | Swami Nath Trading Company</title>
+  <meta name="description" content="Contact SWACO — Swami Nath Trading Company. Call, WhatsApp, or email us for electrical goods enquiries in Delhi NCR."/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root{--red:#C8102E;--red-dark:#9B0C23;--white:#FFFFFF;--off-white:#FDF8F8;--cream:#FFF5F5;--grey:#6B7280;--dark:#1A0A0A;--border:#F0D0D0;}
+    *{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--dark);overflow-x:hidden;}
+    .topbar{background:var(--red-dark);color:white;font-size:.78rem;padding:7px 0;}.topbar-inner{max-width:1200px;margin:auto;padding:0 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;}.topbar a{color:#ffc8c8;text-decoration:none;}
+    header{background:var(--white);border-bottom:2px solid var(--red);position:sticky;top:0;z-index:1000;box-shadow:0 2px 20px rgba(200,16,46,.10);}.header-inner{max-width:1200px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;}.logo{display:flex;align-items:center;gap:14px;text-decoration:none;}.logo-icon{width:52px;height:52px;background:var(--red);border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:900;color:white;box-shadow:0 4px 14px rgba(200,16,46,.35);}.logo-name{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--red);line-height:1;letter-spacing:2px;}.logo-sub{font-size:.68rem;color:var(--grey);letter-spacing:.15em;text-transform:uppercase;margin-top:2px;}
+    nav{display:flex;align-items:center;gap:6px;}nav a{font-size:.88rem;font-weight:500;color:var(--dark);text-decoration:none;padding:8px 14px;border-radius:6px;transition:all .2s;}nav a:hover,nav a.active{background:var(--cream);color:var(--red);}.nav-cta{background:var(--red)!important;color:white!important;font-weight:600!important;padding:9px 18px!important;}.hamburger{display:none;cursor:pointer;flex-direction:column;gap:5px;}.hamburger span{width:24px;height:2px;background:var(--dark);border-radius:2px;}
+    .page-hero{background:linear-gradient(135deg,var(--red-dark),var(--red));padding:60px 24px;position:relative;overflow:hidden;}.page-hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");}.page-hero-inner{max-width:1200px;margin:auto;position:relative;z-index:1;}.breadcrumb{display:flex;align-items:center;gap:8px;margin-bottom:16px;font-size:.8rem;}.breadcrumb a{color:rgba(255,255,255,.65);text-decoration:none;}.breadcrumb span{color:rgba(255,255,255,.4);}.breadcrumb .current{color:white;font-weight:600;}.page-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:900;color:white;margin-bottom:12px;}.page-hero p{color:rgba(255,255,255,.82);font-size:1rem;max-width:560px;line-height:1.65;}
+    .main{max-width:1200px;margin:auto;padding:60px 24px;display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start;}
+    .contact-channels{display:flex;flex-direction:column;gap:18px;}
+    .channel-card{background:var(--off-white);border:1.5px solid var(--border);border-radius:14px;padding:24px;display:flex;align-items:center;gap:18px;text-decoration:none;color:var(--dark);transition:all .25s;}
+    .channel-card:hover{border-color:var(--red);transform:translateX(4px);box-shadow:0 6px 20px rgba(200,16,46,.10);}
+    .channel-icon{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0;}
+    .channel-icon.red{background:var(--red);}
+    .channel-icon.green{background:#25D366;}
+    .channel-icon.blue{background:#0088CC;}
+    .channel-icon.dark{background:var(--dark);}
+    .channel-title{font-weight:700;font-size:1rem;margin-bottom:3px;}
+    .channel-detail{font-size:.85rem;color:var(--grey);}
+    .channel-badge{font-size:.7rem;font-weight:700;background:var(--cream);color:var(--red);border:1px solid var(--border);padding:2px 10px;border-radius:100px;margin-top:4px;display:inline-block;}
+    .hours-card{background:var(--dark);border-radius:14px;padding:24px;margin-top:4px;}
+    .hours-title{color:white;font-weight:700;font-size:.9rem;margin-bottom:14px;letter-spacing:.05em;}
+    .hours-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:.85rem;}
+    .hours-row:last-child{border:none;}
+    .hours-day{color:rgba(255,255,255,.6);}
+    .hours-time{color:white;font-weight:600;}
+    .hours-time.closed{color:#FF6B6B;}
+    /* Form */
+    .contact-form{background:white;border:1.5px solid var(--border);border-radius:16px;padding:36px;box-shadow:0 8px 32px rgba(200,16,46,.06);}
+    .form-title{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:900;margin-bottom:6px;}
+    .form-subtitle{font-size:.85rem;color:var(--grey);margin-bottom:24px;}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+    .form-group{margin-bottom:14px;}
+    .form-group label{display:block;font-size:.82rem;font-weight:600;margin-bottom:5px;}
+    .form-group input,.form-group select,.form-group textarea{width:100%;border:1.5px solid var(--border);border-radius:8px;padding:10px 13px;font-family:'DM Sans',sans-serif;font-size:.9rem;outline:none;background:var(--off-white);transition:border-color .2s;}
+    .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--red);background:white;}
+    .form-group textarea{min-height:100px;resize:vertical;}
+    .btn-submit{width:100%;background:var(--red);color:white;border:none;padding:13px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:1rem;font-weight:700;cursor:pointer;transition:all .2s;}
+    .btn-submit:hover{background:var(--red-dark);transform:translateY(-1px);}
+    .success-msg{display:none;background:#ECFDF5;border:1.5px solid #A7F3D0;border-radius:8px;padding:14px 18px;color:#065F46;font-size:.9rem;font-weight:600;margin-top:14px;text-align:center;}
+    /* Map placeholder */
+    .map-section{background:var(--off-white);padding:0 24px 60px;}
+    .map-inner{max-width:1200px;margin:auto;}
+    .map-placeholder{background:var(--dark);border-radius:16px;height:280px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;color:rgba(255,255,255,.5);font-size:.9rem;border:1.5px solid rgba(255,255,255,.05);}
+    .map-placeholder-icon{font-size:3rem;opacity:.3;}
+    footer{background:var(--dark);color:rgba(255,255,255,.75);padding:60px 24px 30px;}.footer-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.08);}.footer-logo-name{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:white;letter-spacing:2px;margin-bottom:4px;}.footer-logo-sub{font-size:.7rem;letter-spacing:.15em;color:rgba(255,255,255,.4);text-transform:uppercase;margin-bottom:16px;}.footer-about{font-size:.85rem;line-height:1.7;margin-bottom:20px;}.footer-gst{display:inline-block;background:rgba(200,16,46,.2);border:1px solid rgba(200,16,46,.3);color:#FFB0B0;font-size:.75rem;font-weight:600;padding:5px 12px;border-radius:6px;}.footer-heading{font-size:.75rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:white;margin-bottom:18px;}.footer-links{list-style:none;}.footer-links li{margin-bottom:10px;}.footer-links a{color:rgba(255,255,255,.6);text-decoration:none;font-size:.87rem;}.footer-links a:hover{color:#E8192E;}.footer-bottom{max-width:1200px;margin:24px auto 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:.78rem;color:rgba(255,255,255,.35);}.footer-bottom a{color:rgba(255,255,255,.5);text-decoration:none;}
+    .whatsapp-btn{position:fixed;bottom:24px;right:24px;width:58px;height:58px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;z-index:9999;text-decoration:none;animation:pulse 2.5s infinite;}@keyframes pulse{0%,100%{box-shadow:0 6px 20px rgba(37,211,102,.45);}50%{box-shadow:0 6px 30px rgba(37,211,102,.70);}}
+    @media(max-width:768px){.main{grid-template-columns:1fr;}.form-row{grid-template-columns:1fr;}}
+    @media(max-width:600px){nav{display:none;}nav.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:white;padding:16px;border-top:1px solid var(--border);box-shadow:0 8px 24px rgba(0,0,0,.1);}.hamburger{display:flex;}.footer-grid{grid-template-columns:1fr 1fr;}}
+  </style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner"><span>📍 Serving Delhi NCR & Pan India &nbsp;|&nbsp; GST Invoices on All Orders</span><span>📞 <a href="tel:+919821258991">+91 98212 58991</a> &nbsp;|&nbsp; ✉️ <a href="/cdn-cgi/l/email-protection#375e595158774440565458525b525443455e54565b441954585a"><span class="__cf_email__" data-cfemail="8ce5e2eae3ccfffbedefe3e9e0e9eff8fee5efede0ffa2efe3e1">[email&#160;protected]</span></a></span></div></div>
+<header><div class="header-inner"><a href="homepage.html" class="logo"><div class="logo-icon">SW</div><div><div class="logo-name">SWACO</div><div class="logo-sub">Swami Nath Trading Co. · Delhi NCR</div></div></a><nav id="mainNav"><a href="homepage.html">Home</a><a href="products.html">Products</a><a href="brands.html">Brands</a><a href="about.html">About</a><a href="contact.html" class="active">Contact</a><a href="quote.html" class="nav-cta">Get Quote ⚡</a></nav><div class="hamburger" onclick="document.getElementById('mainNav').classList.toggle('open')"><span></span><span></span><span></span></div></div></header>
+
+<div class="page-hero"><div class="page-hero-inner"><div class="breadcrumb"><a href="homepage.html">Home</a><span>›</span><span class="current">Contact Us</span></div><h1>Get in Touch</h1><p>Have a product query, need a bulk quote, or want to visit us? We're easy to reach — and we always respond fast.</p></div></div>
+
+<div class="main">
+  <div>
+    <div style="font-size:.75rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:10px;">Reach Us On</div>
+    <h2 style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;margin-bottom:24px;">We're Always<br>Just a Message Away</h2>
+    <div class="contact-channels">
+      <a href="https://wa.me/919821258991?text=Hi SWACO, I need help with electrical goods" target="_blank" class="channel-card">
+        <div class="channel-icon green">💬</div>
+        <div><div class="channel-title">WhatsApp</div><div class="channel-detail">+91 98212 58991</div><div class="channel-badge">⚡ Fastest — Reply in 1 hour</div></div>
+      </a>
+      <a href="tel:+919821258991" class="channel-card">
+        <div class="channel-icon red">📞</div>
+        <div><div class="channel-title">Call Us</div><div class="channel-detail">+91 98212 58991</div><div class="channel-badge">Mon–Sat · 9AM–7PM</div></div>
+      </a>
+      <a href="/cdn-cgi/l/email-protection#83eaede5ecc3f0f4e2e0ece6efe6e0f7f1eae0e2eff0ade0ecee" class="channel-card">
+        <div class="channel-icon dark">✉️</div>
+        <div><div class="channel-title">Email</div><div class="channel-detail"><span class="__cf_email__" data-cfemail="7f161119103f0c081e1c101a131a1c0b0d161c1e130c511c1012">[email&#160;protected]</span></div><div class="channel-badge">Response within 24 hours</div></div>
+      </a>
+      <div class="channel-card" style="cursor:default;">
+        <div class="channel-icon" style="background:var(--cream);border:1.5px solid var(--border);">📍</div>
+        <div><div class="channel-title">Address</div><div class="channel-detail">Delhi NCR, India<br><span style="font-size:.78rem;color:var(--red);">(Full address coming soon)</span></div></div>
+      </div>
+    </div>
+    <div class="hours-card" style="margin-top:20px;">
+      <div class="hours-title">🕐 Business Hours</div>
+      <div class="hours-row"><span class="hours-day">Monday – Friday</span><span class="hours-time">9:00 AM – 7:00 PM</span></div>
+      <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">9:00 AM – 5:00 PM</span></div>
+      <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time closed">Closed</span></div>
+      <div style="margin-top:12px;font-size:.78rem;color:rgba(255,255,255,.4);">WhatsApp available 24/7 for urgent queries</div>
+    </div>
+  </div>
+  <div class="contact-form">
+    <div class="form-title">Send Us a Message</div>
+    <div class="form-subtitle">Fill in your details and we'll get back to you via WhatsApp within 1 hour.</div>
+    <div class="form-row">
+      <div class="form-group"><label>Your Name *</label><input type="text" id="c-name" placeholder="Rajesh Kumar"/></div>
+      <div class="form-group"><label>Phone / WhatsApp *</label><input type="tel" id="c-phone" placeholder="+91 98765 43210"/></div>
+    </div>
+    <div class="form-group"><label>Email (optional)</label><input type="email" id="c-email" placeholder="you@email.com"/></div>
+    <div class="form-group"><label>Subject</label>
+      <select id="c-subject">
+        <option>Product Enquiry</option>
+        <option>Bulk / Wholesale Quote</option>
+        <option>Order Status</option>
+        <option>Return / Complaint</option>
+        <option>Partnership / Dealership</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div class="form-group"><label>Message *</label><textarea id="c-msg" placeholder="Tell us what you need — product name, quantity, delivery city..."></textarea></div>
+    <button class="btn-submit" onclick="sendContact()">💬 Send via WhatsApp</button>
+    <div class="success-msg" id="successMsg">✅ Opening WhatsApp with your message...</div>
+  </div>
+</div>
+
+<!-- Map placeholder -->
+<div class="map-section"><div class="map-inner">
+  <div class="map-placeholder">
+    <div class="map-placeholder-icon">📍</div>
+    <div>Google Map will appear here once address is confirmed</div>
+    <div style="font-size:.78rem;">Add your address and embed Google Maps iframe here</div>
+  </div>
+</div></div>
+
+<footer><div class="footer-grid"><div><div class="footer-logo-name">SWACO</div><div class="footer-logo-sub">Swami Nath Trading Company · Delhi NCR</div><p class="footer-about">SWACO — Swami Nath Trading Company. Delhi NCR's trusted supplier of electrical goods.</p><span class="footer-gst">GST: XX XXXXX XXXX X XX</span></div><div><div class="footer-heading">Products</div><ul class="footer-links"><li><a href="products.html#cables">Wires & Cables</a></li><li><a href="products.html#switchgear">MCCBs & MCBs</a></li><li><a href="products.html#fans">Fans & Ventilation</a></li><li><a href="products.html#lighting">LED Lighting</a></li></ul></div><div><div class="footer-heading">Company</div><ul class="footer-links"><li><a href="homepage.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="brands.html">Brands</a></li><li><a href="quote.html">Get a Quote</a></li></ul></div><div><div class="footer-heading">Contact</div><div style="font-size:.85rem;line-height:1.9;color:rgba(255,255,255,.6);">📍 Delhi NCR, India<br>📞 +91 98212 58991<br>✉️ info@swacoelectricals.com<br>🕐 Mon–Sat: 9AM–7PM</div></div></div><div class="footer-bottom"><span>© 2025 SWACO — Swami Nath Trading Company. All rights reserved.</span><span><a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="terms.html">Terms</a></span></div></footer>
+<a href="https://wa.me/919821258991" class="whatsapp-btn" target="_blank">💬</a>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+function sendContact(){
+  const name=document.getElementById('c-name').value.trim();
+  const phone=document.getElementById('c-ph
