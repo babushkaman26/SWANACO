@@ -204,6 +204,15 @@
       position: relative;
       overflow: hidden;
     }
+    .product-img.product-img-cover { padding: 12px; }
+    .product-img.product-img-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      position: relative;
+      z-index: 1;
+      mix-blend-mode: multiply;
+    }
     .product-img::after {
       content: '';
       position: absolute; inset: 0;
@@ -225,8 +234,22 @@
     .product-brand { font-size: 0.7rem; font-weight: 700; color: var(--red); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 5px; }
     .product-name { font-weight: 700; font-size: 0.9rem; color: var(--dark); margin-bottom: 6px; line-height: 1.35; flex: 1; }
     .product-spec { font-size: 0.75rem; color: var(--grey); margin-bottom: 12px; line-height: 1.4; }
-    .product-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 10px; border-top: 1px solid var(--border-light); }
-    .product-price { font-weight: 700; font-size: 0.88rem; color: var(--dark); }
+    .product-footer {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-light);
+    }
+    .product-price {
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--dark);
+      flex: 1 1 110px;
+      min-width: 0;
+    }
     .product-price span { font-size: 0.72rem; color: var(--grey); font-weight: 400; }
     .product-quote-btn {
       background: var(--red);
@@ -239,6 +262,8 @@
       cursor: pointer;
       transition: all 0.2s;
       font-family: 'DM Sans', sans-serif;
+      flex: 0 0 auto;
+      white-space: nowrap;
     }
     .product-quote-btn:hover { background: var(--red-dark); }
 
@@ -308,10 +333,12 @@
       .sidebar { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr 1fr; }
       .products-grid { grid-template-columns: repeat(2, 1fr); }
+      .product-footer { align-items: stretch; }
+      .product-quote-btn { width: 100%; }
     }
 
     /* Animations */
-    .fade-up { opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
+    .fade-up { opacity: 1; transform: translateY(0); transition: opacity 0.5s ease, transform 0.5s ease; }
     .fade-up.visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
@@ -389,44 +416,44 @@
         <span class="filter-count">500+</span>
       </a>
       <a class="filter-item" href="#cables" data-filter-group="category" data-filter-value="cables">
-        <span>🔌 Wires & Cables</span>
+        <span>Wires & Cables</span>
         <span class="filter-count">80+</span>
       </a>
+      <a class="filter-item" href="#polycab-products" data-filter-group="category" data-filter-value="polycab-products">
+        <span>Polycab Cable Catalog</span>
+        <span class="filter-count">90+</span>
+      </a>
       <a class="filter-item" href="#switchgear" data-filter-group="category" data-filter-value="switchgear">
-        <span>⚡ Switchgear</span>
+        <span>Switchgear & Protection</span>
         <span class="filter-count">60+</span>
       </a>
+      <a class="filter-item" href="#schneider-products" data-filter-group="category" data-filter-value="schneider-products">
+        <span>Schneider Contactors</span>
+        <span class="filter-count">65+</span>
+      </a>
+      <a class="filter-item" href="#havells-products" data-filter-group="category" data-filter-value="havells-products">
+        <span>Havells Catalog</span>
+        <span class="filter-count">48</span>
+      </a>
       <a class="filter-item" href="#fans" data-filter-group="category" data-filter-value="fans">
-        <span>🌀 Fans & Ventilation</span>
+        <span>Fans & Ventilation</span>
         <span class="filter-count">45+</span>
       </a>
       <a class="filter-item" href="#lighting" data-filter-group="category" data-filter-value="lighting">
-        <span>💡 LED Lighting</span>
+        <span>LED Lighting</span>
         <span class="filter-count">70+</span>
       </a>
       <a class="filter-item" href="#db" data-filter-group="category" data-filter-value="db">
-        <span>🏗️ Distribution Boards</span>
+        <span>Distribution Boards</span>
         <span class="filter-count">35+</span>
       </a>
-      <a class="filter-item" href="#conduits" data-filter-group="category" data-filter-value="conduits">
-        <span>🔧 Conduits & Trays</span>
-        <span class="filter-count">50+</span>
-      </a>
-      <a class="filter-item" href="#power" data-filter-group="category" data-filter-value="power">
-        <span>🔋 Power Equipment</span>
-        <span class="filter-count">40+</span>
-      </a>
       <a class="filter-item" href="#motors" data-filter-group="category" data-filter-value="motors">
-        <span>⚙️ Motors & Drives</span>
+        <span>Motors & Drives</span>
         <span class="filter-count">30+</span>
       </a>
       <a class="filter-item" href="#accessories" data-filter-group="category" data-filter-value="accessories">
-        <span>🔩 Wiring Accessories</span>
+        <span>Wiring Accessories</span>
         <span class="filter-count">55+</span>
-      </a>
-      <a class="filter-item" href="#tools" data-filter-group="category" data-filter-value="tools">
-        <span>🧰 Tools & Safety</span>
-        <span class="filter-count">40+</span>
       </a>
     </div>
 
@@ -825,6 +852,104 @@
               </div>
             </div>
           `).join('');
+        }
+      </script>
+    </div>
+
+    <div class="cat-section fade-up" id="havells-products">
+      <div class="cat-section-header">
+        <div class="cat-section-left">
+          <div class="cat-section-icon">H</div>
+          <div>
+            <div class="cat-section-name">Havells Catalog</div>
+            <div class="cat-section-count" id="havells-products-total">Loading Havells products from havellslist.csv...</div>
+          </div>
+        </div>
+        <a href="brands.html" class="cat-view-all">Havells Brand Page</a>
+      </div>
+      <div class="subcat-note">
+        This section lists the items from <strong>havellslist.csv</strong> directly on the products page so customers can browse the full Havells range and request a quote for any listed product.
+      </div>
+      <div id="havells-products-root"></div>
+      <script>
+        const havellsCatalog = [
+          { name: "Three Pole Instaline Automatic Transfer Switch (with primary Protection) from 100 A - 160 A", badge: "Transfer", spec: "Available in Open Execution | Automatic Transfer with time delay | Positive indication through flag indicator", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/i/h/ihyfcdo315_base_6.jpg" },
+          { name: "Four Pole Instaline Automatic Transfer Switch from 200 A - 315 A", badge: "Transfer", spec: "Available in Open Execution | Automatic Transfer with time delay | Positive indication through flag indicator", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/f/o/four_pole_instaline_automatic_transfer_switch_from_200_a_-_315_a.jpg" },
+          { name: "Three Pole Instaline Automatic Transfer Switch (with primary Protection) from 200 A - 315 A", badge: "Transfer", spec: "Available in Open Execution | Automatic Transfer with time delay | Positive indication through flag indicator", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/i/h/ihyfcdo315_base_5.jpg" },
+          { name: "Instaline Automatic Transfer Switch (with primary Protection) from 100 A - 160 A in Four Pole", badge: "Transfer", spec: "Available with Enclosure | Automatic Transfer with time delay | Positive indication through flag indicator", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/i/n/instaline_automatic_transfer_switch_with_primary_protection_from_100_a_-_160_a_in_four_pole.jpg" },
+          { name: "Instaline Automatic Transfer Switch from 200 A - 315 A in Three Pole", badge: "Transfer", spec: "Available with Enclosure | Automatic Transfer with time delay | Positive indication through flag indicator", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/i/n/instaline_automatic_transfer_switch_from_200_a_-_315_a_in_three_pole_1.jpg" },
+          { name: "Four Pole Instaline Automatic Transfer Switch from 100 A - 160 A", badge: "Transfer", spec: "Available in Open Execution | Automatic Transfer with time delay | Positive indication through flag indicator", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/f/o/four_pole_instaline_automatic_transfer_switch_from_100_a_-_160_a.jpg" },
+          { name: "Instaline Automatic Transfer Switch from 100 A - 160 A in Four Pole", badge: "Transfer", spec: "Available with Enclosure | Automatic Transfer with time delay | Positive indication through flag indicator", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/i/n/instaline_automatic_transfer_switch_from_100_a_-_160_a_in_four_pole_1.jpg" },
+          { name: "Instaline Automatic Transfer Switch (with primary Protection) from 400 A - 630 A in Three Pole", badge: "Transfer", spec: "Available with Enclosure | Automatic Transfer with time delay | Positive indication through flag indicator", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/i/n/instaline_automatic_transfer_switch_with_primary_protection_from_400_a_-_630_a_in_three_pole.jpg" },
+          { name: "Instaline Automatic Transfer Switch (with primary Protection) from 400 A - 630 A in Four Pole", badge: "Transfer", spec: "Available with Enclosure | Automatic Transfer with time delay | Positive indication through flag indicator", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/i/n/instaline_automatic_transfer_switch_with_primary_protection_from_400_a_-_630_a_in_four_pole.jpg" },
+          { name: "Manual Fixed ACB with Three Pole having Microprocessor based Release IPR 2", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Mid Version | Measurement Function Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_fixed_acb_with_three_pole_having_microprocessor_based_release_ipr_2.jpg" },
+          { name: "Electrical Fixed ACB with Four Pole having Microprocessor based Release IPR 1", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Basic Version | Allows Current & Time Adjustment for all functions", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_fixed_acb_with_four_pole_having_microprocessor_based_release_ipr_1_1.jpg" },
+          { name: "Electrical Fixed ACB with Four Pole having Microprocessor based Release IPR E", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Economy Version | Allows Overload Current Setting", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_fixed_acb_with_four_pole_having_microprocessor_based_release_ipr_e.jpg" },
+          { name: "Manual Fixed ACB with Three Pole having Microprocessor based Release IPR 1", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Basic Version | Allows Current & Time Adjustment for all functions", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_fixed_acb_with_three_pole_having_microprocessor_based_release_ipr_1.jpg" },
+          { name: "Electrical Fixed without Release ACB with Three Pole", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | High End Version | All Measurement Facility Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_fixed_without_release_acb_with_three_pole.jpg" },
+          { name: "Electrical Fixed ACB with Three Pole having Microprocessor based Release IPR E", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Economy Version | Allows Overload Current Setting", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_fixed_acb_with_three_pole_having_microprocessor_based_release_ipr_e.jpg" },
+          { name: "Electrical Fixed ACB with Four Pole having Microprocessor based Release IPR 2", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Mid Version | Measurement Function Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_fixed_acb_with_four_pole_having_microprocessor_based_release_ipr_2.jpg" },
+          { name: "Manual Drawout ACB with Four Pole having Microprocessor based Release IPR E", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Economy Version | Allows Overload Current Setting", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_drawout_acb_with_four_pole_having_microprocessor_based_release_ipr_e.jpg" },
+          { name: "Electrical Drawout ACB with Three Pole having Microprocessor based Release IPR E", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Economy Version | Allows Overload Current Setting", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_drawout_acb_with_three_pole_having_microprocessor_based_release_ipr_e.jpg" },
+          { name: "Electrical Drawout without Release ACB with Four Pole", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | High End Version | All Measurement Facility Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_drawout_without_release_acb_with_four_pole.jpg" },
+          { name: "Electrical Fixed ACB with Three Pole having Microprocessor based Release IPR 1", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Basic Version | Allows Current & Time Adjustment for all functions", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_fixed_acb_with_three_pole_having_microprocessor_based_release_ipr_1.jpg" },
+          { name: "Manual Fixed without Release ACB with Three Pole", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | High End Version | All Measurement Facility Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_fixed_without_release_acb_with_three_pole_1.jpg" },
+          { name: "Manual Fixed without Release ACB with Four Pole", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | High End Version | All Measurement Facility Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_fixed_without_release_acb_with_four_pole.jpg" },
+          { name: "Electrical Fixed ACB with Three Pole having Microprocessor based Release IPR 2", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Mid Version | Measurement Function Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_fixed_acb_with_three_pole_having_microprocessor_based_release_ipr_2.jpg" },
+          { name: "Manual Fixed ACB with Four Pole having Microprocessor based Release IPR 2", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Mid Version | Measurement Function Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_fixed_acb_with_four_pole_having_microprocessor_based_release_ipr_2.jpg" },
+          { name: "Electrical Drawout ACB with Four Pole having Microprocessor based Release IPR 1", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Basic Version | Allows Current & Time Adjustment for all functions", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_drawout_acb_with_four_pole_having_microprocessor_based_release_ipr_1.jpg" },
+          { name: "Manual Drawout ACB with Three Pole having Microprocessor based Release IPR E", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Economy Version | Allows Overload Current Setting", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_drawout_acb_with_three_pole_having_microprocessor_based_release_ipr_e.jpg" },
+          { name: "Manual Fixed ACB with Four Pole having Microprocessor based Release IPR E", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Economy Version | Allows Overload Current Setting", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_fixed_acb_with_four_pole_having_microprocessor_based_release_ipr_e.jpg" },
+          { name: "Manual Drawout without Release ACB with Four Pole", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | High End Version | All Measurement Facility Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_drawout_without_release_acb_with_four_pole.jpg" },
+          { name: "Electrical Drawout without Release ACB with Three Pole", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | High End Version | All Measurement Facility Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_drawout_without_release_acb_with_three_pole.jpg" },
+          { name: "Electrical Drawout ACB with Three Pole having Microprocessor based Release IPR 1", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Basic Version | Allows Current & Time Adjustment for all functions", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_drawout_acb_with_three_pole_having_microprocessor_based_release_ipr_1.jpg" },
+          { name: "Manual Drawout ACB with Four Pole having Microprocessor based Release IPR 2", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Mid Version | Measurement Function Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_drawout_acb_with_four_pole_having_microprocessor_based_release_ipr_2.jpg" },
+          { name: "Manual Drawout ACB with Three Pole having Microprocessor based Release IPR 1", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Basic Version | Allows Current & Time Adjustment for all functions", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_drawout_acb_with_three_pole_having_microprocessor_based_release_ipr_1.jpg" },
+          { name: "Manual Drawout ACB with Four Pole having Microprocessor based Release IPR 1", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Basic Version | Allows Current & Time Adjustment for all functions", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_drawout_acb_with_four_pole_having_microprocessor_based_release_ipr_1.jpg" },
+          { name: "Electrical Fixed without Release ACB with Four Pole", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | High End Version | All Measurement Facility Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_fixed_without_release_acb_with_four_pole.jpg" },
+          { name: "Electrical Drawout ACB with Four Pole having Microprocessor based Release IPR E", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Economy Version | Allows Overload Current Setting", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_drawout_acb_with_four_pole_having_microprocessor_based_release_ipr_e.jpg" },
+          { name: "Manual Fixed ACB with Four Pole having Microprocessor based Release IPR 1", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Basic Version | Allows Current & Time Adjustment for all functions", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_fixed_acb_with_four_pole_having_microprocessor_based_release_ipr_1.jpg" },
+          { name: "Manual Drawout without Release ACB with Three Pole", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | High End Version | All Measurement Facility Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_drawout_without_release_acb_with_three_pole.jpg" },
+          { name: "Electrical Drawout ACB with Four Pole having Microprocessor based Release IPR 2", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Mid Version | Measurement Function Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_drawout_acb_with_four_pole_having_microprocessor_based_release_ipr_2.jpg" },
+          { name: "Manual Drawout ACB with Three Pole having Microprocessor based Release IPR 2", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Mid Version | Measurement Function Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/m/a/manual_drawout_acb_with_three_pole_having_microprocessor_based_release_ipr_2.jpg" },
+          { name: "Electrical Drawout ACB with Three Pole having Microprocessor based Release IPR 2", badge: "ACB", spec: "Range 400 A - 6300 A, Breaking Capacity 50 kA -150 kA in TP & FP | Mid Version | Measurement Function Available", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/e/l/electrical_drawout_acb_with_three_pole_having_microprocessor_based_release_ipr_2.jpg" },
+          { name: "Titania Plus Air Circuit Breaker", badge: "ACB", spec: "Range : 630 A - 6300 A, Breaking Capacity 65 kA to 150 kA in 3P & 4P | Version : Manual and Electrical, Fixed & Draw out | Microprocessor Based Release with Adjustable Settings", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/t/i/titania_plus_air_circuit_breaker.jpg" },
+          { name: "Capacitor Duty Contactor", badge: "Contactor", spec: "APFC Switching Application | The Rating is available from 3 kVAr to 66 kVAr | Available in 24 V, 110 V, 240 V, 415 V, 260 V - 440 V", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/c/a/capacitor_duty_contactor_1.jpg" },
+          { name: "Frame - 2", badge: "Contactor", spec: "For Fast Switching | The Rating is available from 25 A to 40 A | Available in 24 V,110 V, 150 V- 300 V, 240 V, 415 V, 260 V- 440 V", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/f/r/frame_-_2_1.jpg" },
+          { name: "Single Phase Submersible Starters", badge: "Starter", spec: "For Motor Starting | The Rating is available from 0.5 HP to 3 HP | Available in 140 V - 270 V, 240 V", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/i/h/ihadoah1f1_base.jpg" },
+          { name: "Single Phase DOL Starter", badge: "Starter", spec: "For Motor Starting | The Rating is available from 0.5 HP to 3 HP | Available in 140 V - 270 V, 240 V", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/s/i/single_phase_dol_starter_2_1.jpg" },
+          { name: "ASD Three Phase Submersible Starters", badge: "Starter", spec: "For Motor Starting | The Rating is available from 20 HP to 50 HP | Available in 415 V, 200 V - 400 V & 260 V - 440 V", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/a/s/asd_three_phase_submersible_starters_1__1.jpg" },
+          { name: "L Frame Digital MCCB", badge: "MCCB", spec: "Range : 250 A - 630 A , Breaking Capacity 36 kA / 50 kA | Version - 3P & 4Pwsn | Microprocessor Based Release with Adjustable Settings", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/l/_/l_frame_digital_mccb.jpg" },
+          { name: "F Frame Digital MCCB", badge: "MCCB", spec: "Range : 25 A - 250 A , Breaking Capacity 35 kA / 50 kA | Version - 3P & 4Pwsn | Microprocessor Based Release with Adjustable Settings", image: "https://havells.com/media/catalog/product/cache/2051dfe7399bbb12fcdb3313c6f79cc4/f/_/f_frame_digital_mccb.jpg" }
+        ];
+
+        const havellsRoot = document.getElementById('havells-products-root');
+        const havellsTotal = document.getElementById('havells-products-total');
+        if (havellsRoot) {
+          havellsRoot.innerHTML = `
+            <div class="products-grid">
+              ${havellsCatalog.map(item => `
+                <a href="#" class="product-card" onclick="openModal('${item.name.replaceAll("'", "\\'")}'); return false;">
+                  <div class="product-img product-img-cover">
+                    <img src="${item.image}" alt="${item.name}" loading="lazy" referrerpolicy="no-referrer"/>
+                    <span class="product-badge">${item.badge}</span>
+                  </div>
+                  <div class="product-body">
+                    <div class="product-brand">Havells</div>
+                    <div class="product-name">${item.name}</div>
+                    <div class="product-spec">${item.spec.replaceAll('|', '&middot;')}</div>
+                    <div class="product-footer">
+                      <div class="product-price">Call <span>/ unit</span></div>
+                      <button class="product-quote-btn" onclick="openModal('${item.name.replaceAll("'", "\\'")}'); event.stopPropagation();">Get Quote</button>
+                    </div>
+                  </div>
+                </a>
+              `).join('')}
+            </div>
+          `;
+        }
+        if (havellsTotal) {
+          havellsTotal.textContent = `${havellsCatalog.length} Havells products loaded from havellslist.csv`;
         }
       </script>
     </div>
@@ -1390,13 +1515,17 @@
         const showPolycabForCables = filterState.category === 'cables' && sectionId === 'polycab-products';
         const showSchneiderForBrand = filterState.brand === 'Schneider' && sectionId === 'schneider-products';
         const showSchneiderForSwitchgear = filterState.category === 'switchgear' && sectionId === 'schneider-products';
+        const showHavellsForBrand = filterState.brand === 'Havells' && sectionId === 'havells-products';
+        const showHavellsForSwitchgear = filterState.category === 'switchgear' && sectionId === 'havells-products';
         const matchesCategory =
           filterState.category === 'all' ||
           sectionId === filterState.category ||
           showPolycabForBrand ||
           showPolycabForCables ||
           showSchneiderForBrand ||
-          showSchneiderForSwitchgear;
+          showSchneiderForSwitchgear ||
+          showHavellsForBrand ||
+          showHavellsForSwitchgear;
         const matchesBrand = filterState.brand === 'all' || cardBrand === normalizeText(filterState.brand);
         const showCard = matchesSearch && matchesCategory && matchesBrand;
 
@@ -1496,6 +1625,10 @@
 
     if (filterState.brand === 'Polycab') {
       focusSection('polycab-products', true);
+    }
+
+    if (filterState.brand === 'Havells') {
+      focusSection('havells-products', true);
     }
   }
 
