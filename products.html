@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Products — SWANACO | Swami Nath Trading Company</title>
-  <meta name="description" content="Browse SWANACO's complete range of electrical goods — cables, MCCBs, fans, switchgear, lighting, motors and more. Best prices in Delhi NCR with GST invoices."/>
+  <title>Products &middot; SWANACO | Swami Nath Trading Company</title>
+  <meta name="description" content="Browse SWANACO's complete range of electrical goods &middot; cables, MCCBs, fans, switchgear, lighting, motors and more. Best prices in Delhi NCR with GST invoices."/>
   <meta name="keywords" content="electrical products Delhi, cables MCCBs fans Delhi NCR, industrial electrical goods, Havells Polycab Schneider dealer Delhi"/>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
   <style>
@@ -25,12 +25,12 @@
     html { scroll-behavior: smooth; }
     body { font-family: 'DM Sans', sans-serif; background: var(--white); color: var(--dark); overflow-x: hidden; }
 
-    /* ── TOP BAR ── */
+    /* -- TOP BAR -- */
     .topbar { background: var(--red-dark); color: white; font-size: 0.78rem; letter-spacing: 0.04em; padding: 7px 0; }
     .topbar-inner { max-width: 1200px; margin: auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; }
     .topbar a { color: #ffc8c8; text-decoration: none; }
 
-    /* ── HEADER ── */
+    /* -- HEADER -- */
     header { background: var(--white); border-bottom: 2px solid var(--red); position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 20px rgba(200,16,46,0.10); }
     .header-inner { max-width: 1200px; margin: auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .logo { display: flex; align-items: center; gap: 14px; text-decoration: none; }
@@ -45,7 +45,7 @@
     .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; }
     .hamburger span { width: 24px; height: 2px; background: var(--dark); border-radius: 2px; }
 
-    /* ── PAGE HERO ── */
+    /* -- PAGE HERO -- */
     .page-hero {
       background: linear-gradient(135deg, var(--red-dark) 0%, var(--red) 60%, #E8192E 100%);
       padding: 56px 24px 52px;
@@ -70,10 +70,10 @@
     .hero-stat-num { font-family: 'Playfair Display', serif; font-size: 1.7rem; font-weight: 900; color: white; line-height: 1; }
     .hero-stat-label { font-size: 0.75rem; color: rgba(255,255,255,0.65); margin-top: 3px; letter-spacing: 0.05em; }
 
-    /* ── MAIN LAYOUT ── */
+    /* -- MAIN LAYOUT -- */
     .main-layout { max-width: 1200px; margin: auto; padding: 40px 24px; display: grid; grid-template-columns: 260px 1fr; gap: 32px; align-items: start; }
 
-    /* ── SIDEBAR ── */
+    /* -- SIDEBAR -- */
     .sidebar { position: sticky; top: 90px; }
     .sidebar-card { background: var(--off-white); border: 1.5px solid var(--border); border-radius: 14px; padding: 22px; margin-bottom: 18px; }
     .sidebar-title { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; }
@@ -88,8 +88,10 @@
     .sidebar-wa-title { font-weight: 700; font-size: 0.95rem; margin-bottom: 4px; }
     .sidebar-wa-sub { font-size: 0.78rem; opacity: 0.9; }
 
-    /* ── PRODUCTS AREA ── */
+    /* -- PRODUCTS AREA -- */
     .products-area {}
+    .brand-catalogs-root { display: flex; flex-direction: column; gap: 32px; }
+    .catalog-source-hidden { display: none !important; }
 
     /* Search + sort bar */
     .products-toolbar { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; flex-wrap: wrap; }
@@ -97,7 +99,7 @@
     .search-box input { border: none; background: transparent; outline: none; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; color: var(--dark); width: 100%; }
     .search-box input::placeholder { color: var(--grey); }
     .search-icon { color: var(--grey); font-size: 1rem; flex-shrink: 0; }
-    .sort-select { border: 1.5px solid var(--border); border-radius: 10px; padding: 10px 14px; font-family: 'DM Sans', sans-serif; font-size: 0.88rem; color: var(--dark); background: var(--off-white); outline: none; cursor: pointer; }
+    .sort-select { appearance: auto; border: 1.5px solid var(--border); border-radius: 10px; padding: 10px 14px; font-family: 'DM Sans', sans-serif; font-size: 0.88rem; color: var(--dark); background: var(--off-white); outline: none; cursor: pointer; }
     .results-count { font-size: 0.82rem; color: var(--grey); font-weight: 500; white-space: nowrap; }
 
     /* Category section */
@@ -252,6 +254,7 @@
     }
     .product-price span { font-size: 0.72rem; color: var(--grey); font-weight: 400; }
     .product-quote-btn {
+      appearance: none;
       background: var(--red);
       color: white;
       font-size: 0.72rem;
@@ -284,7 +287,7 @@
     .enquiry-btn { background: white; color: var(--red); font-weight: 700; font-size: 0.9rem; padding: 12px 24px; border-radius: 8px; text-decoration: none; white-space: nowrap; transition: all 0.2s; display: inline-flex; align-items: center; gap: 8px; }
     .enquiry-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
 
-    /* ── FOOTER ── */
+    /* -- FOOTER -- */
     footer { background: var(--dark); color: rgba(255,255,255,0.75); padding: 60px 24px 30px; }
     .footer-grid { max-width: 1200px; margin: auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.08); }
     .footer-logo-name { font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: 900; color: white; letter-spacing: 2px; margin-bottom: 4px; }
@@ -299,16 +302,16 @@
     .footer-bottom { max-width: 1200px; margin: 24px auto 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 0.78rem; color: rgba(255,255,255,0.35); }
     .footer-bottom a { color: rgba(255,255,255,0.5); text-decoration: none; }
 
-    /* ── WHATSAPP ── */
+    /* -- WHATSAPP -- */
     .whatsapp-btn { position: fixed; bottom: 24px; right: 24px; width: 58px; height: 58px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.7rem; box-shadow: 0 6px 20px rgba(37,211,102,0.45); z-index: 9999; text-decoration: none; transition: all 0.25s; animation: pulse 2.5s infinite; }
     .whatsapp-btn:hover { transform: scale(1.1); }
     @keyframes pulse { 0%, 100% { box-shadow: 0 6px 20px rgba(37,211,102,0.45); } 50% { box-shadow: 0 6px 30px rgba(37,211,102,0.70); } }
 
-    /* ── QUOTE MODAL ── */
+    /* -- QUOTE MODAL -- */
     .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 9998; align-items: center; justify-content: center; padding: 20px; }
     .modal-overlay.open { display: flex; }
     .modal { background: white; border-radius: 16px; padding: 36px; max-width: 480px; width: 100%; box-shadow: 0 24px 64px rgba(0,0,0,0.25); position: relative; }
-    .modal-close { position: absolute; top: 16px; right: 18px; font-size: 1.4rem; cursor: pointer; color: var(--grey); background: none; border: none; line-height: 1; }
+    .modal-close { appearance: none; position: absolute; top: 16px; right: 18px; font-size: 1.4rem; cursor: pointer; color: var(--grey); background: none; border: none; line-height: 1; }
     .modal-title { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 900; margin-bottom: 6px; }
     .modal-product-name { font-size: 0.85rem; color: var(--grey); margin-bottom: 22px; padding: 8px 12px; background: var(--off-white); border-radius: 6px; border-left: 3px solid var(--red); }
     .form-group { margin-bottom: 14px; }
@@ -316,10 +319,10 @@
     .form-group input, .form-group textarea { width: 100%; border: 1.5px solid var(--border); border-radius: 8px; padding: 10px 13px; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; outline: none; background: var(--off-white); transition: border-color 0.2s; }
     .form-group input:focus, .form-group textarea:focus { border-color: var(--red); background: white; }
     .form-group textarea { min-height: 80px; resize: vertical; }
-    .modal-submit { width: 100%; background: var(--red); color: white; border: none; padding: 13px; border-radius: 8px; font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: all 0.2s; }
+    .modal-submit { appearance: none; width: 100%; background: var(--red); color: white; border: none; padding: 13px; border-radius: 8px; font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: all 0.2s; }
     .modal-submit:hover { background: var(--red-dark); }
 
-    /* ── RESPONSIVE ── */
+    /* -- RESPONSIVE -- */
     @media (max-width: 900px) {
       .main-layout { grid-template-columns: 1fr; }
       .sidebar { position: static; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
@@ -347,8 +350,8 @@
 <!-- TOP BAR -->
 <div class="topbar">
   <div class="topbar-inner">
-    <span>📍 Serving Delhi NCR & Pan India &nbsp;|&nbsp; GST Invoices on All Orders</span>
-    <span>📞 <a href="tel:+919821258991">+91 98212 58991</a> &nbsp;|&nbsp; ✉️ <a href="/cdn-cgi/l/email-protection#8ae3e4ece5caf9fdebe9e5efe6efe9fef8e3e9ebe6f9a4e9e5e7"><span class="__cf_email__" data-cfemail="a6cfc8c0c9e6d5d1c7c5c9c3cac3c5d2d4cfc5c7cad588c5c9cb">[email&#160;protected]</span></a></span>
+    <span>&#128205; Serving Delhi NCR & Pan India &nbsp;|&nbsp; GST Invoices on All Orders</span>
+    <span>&#128222; <a href="tel:+919821258991">+91 98212 58991</a> &nbsp;|&nbsp; &#9993; <a href="/cdn-cgi/l/email-protection#8ae3e4ece5caf9fdebe9e5efe6efe9fef8e3e9ebe6f9a4e9e5e7"><span class="__cf_email__" data-cfemail="a6cfc8c0c9e6d5d1c7c5c9c3cac3c5d2d4cfc5c7cad588c5c9cb">[email&#160;protected]</span></a></span>
   </div>
 </div>
 
@@ -359,7 +362,7 @@
       <img src="swanaco_logo.jpeg" alt="SWANACO logo" class="logo-icon" />
       <div>
         <div class="logo-name">SWANACO</div>
-        <div class="logo-sub">Swami Nath Trading Co. · Delhi NCR</div>
+        <div class="logo-sub">Swami Nath Trading Co. &middot; Delhi NCR</div>
       </div>
     </a>
     <nav id="mainNav">
@@ -367,10 +370,11 @@
       <a href="products.html" class="active">Products</a>
       <a href="brands.html">Brands</a>
       <a href="about.html">About</a>
-      <a href="quote.html" class="nav-cta">Get Quote ⚡</a>
+      <a href="quote.html" class="nav-cta">Get Quote &#9889;</a>
     </nav>
     <div class="hamburger" onclick="toggleNav()">
       <span></span><span></span><span></span>
+    </div>
   </div>
 </header>
 
@@ -379,15 +383,15 @@
   <div class="page-hero-inner">
     <div class="breadcrumb">
       <a href="index.html">Home</a>
-      <span>›</span>
+      <span>&middot;</span>
       <span class="current">All Products</span>
     </div>
     <h1>Our Product Range</h1>
     <p>Complete electrical solutions for contractors, builders, factories, and homes. Genuine brands, competitive prices, GST invoices on every order.</p>
     <div class="hero-stats-row">
       <div class="hero-stat">
-        <div class="hero-stat-num">10+</div>
-        <div class="hero-stat-label">Categories</div>
+        <div class="hero-stat-num">Brand</div>
+        <div class="hero-stat-label">First Layout</div>
       </div>
       <div class="hero-stat">
         <div class="hero-stat-num">500+</div>
@@ -401,6 +405,7 @@
         <div class="hero-stat-num">Bulk</div>
         <div class="hero-stat-label">Orders Welcome</div>
       </div>
+    </div>
   </div>
 </div>
 
@@ -410,69 +415,45 @@
   <!-- SIDEBAR -->
   <aside class="sidebar">
     <div class="sidebar-card">
-      <div class="sidebar-title">Browse Categories</div>
-      <a class="filter-item active" href="#cables" data-filter-group="category" data-filter-value="all">
+      <div class="sidebar-title">Browse Brand Catalogs</div>
+      <a class="filter-item active" href="#brand-catalogs-root" data-filter-group="catalog" data-filter-value="all">
         <span>All Products</span>
-        <span class="filter-count">500+</span>
+        <span class="filter-count" data-brand-count="all">500+</span>
       </a>
-      <a class="filter-item" href="#cables" data-filter-group="category" data-filter-value="cables">
-        <span>Wires & Cables</span>
-        <span class="filter-count">80+</span>
+      <a class="filter-item" href="#brand-polycab" data-filter-group="catalog" data-filter-value="brand-polycab">
+        <span>Polycab Catalog</span>
+        <span class="filter-count" data-brand-count="Polycab">0</span>
       </a>
-      <a class="filter-item" href="#polycab-products" data-filter-group="category" data-filter-value="polycab-products">
-        <span>Polycab Cable Catalog</span>
-        <span class="filter-count">90+</span>
+      <a class="filter-item" href="#brand-schneider" data-filter-group="catalog" data-filter-value="brand-schneider">
+        <span>Schneider Catalog</span>
+        <span class="filter-count" data-brand-count="Schneider">0</span>
       </a>
-      <a class="filter-item" href="#switchgear" data-filter-group="category" data-filter-value="switchgear">
-        <span>Switchgear & Protection</span>
-        <span class="filter-count">60+</span>
-      </a>
-      <a class="filter-item" href="#schneider-products" data-filter-group="category" data-filter-value="schneider-products">
-        <span>Schneider Contactors</span>
-        <span class="filter-count">65+</span>
-      </a>
-      <a class="filter-item" href="#havells-products" data-filter-group="category" data-filter-value="havells-products">
+      <a class="filter-item" href="#brand-havells" data-filter-group="catalog" data-filter-value="brand-havells">
         <span>Havells Catalog</span>
-        <span class="filter-count">48</span>
+        <span class="filter-count" data-brand-count="Havells">0</span>
       </a>
-      <a class="filter-item" href="#fans" data-filter-group="category" data-filter-value="fans">
-        <span>Fans & Ventilation</span>
-        <span class="filter-count">45+</span>
+      <a class="filter-item" href="#brand-l-and-t" data-filter-group="catalog" data-filter-value="brand-l-and-t">
+        <span>L&amp;T Catalog</span>
+        <span class="filter-count" data-brand-count="L&T">0</span>
       </a>
-      <a class="filter-item" href="#lighting" data-filter-group="category" data-filter-value="lighting">
-        <span>LED Lighting</span>
-        <span class="filter-count">70+</span>
+      <a class="filter-item" href="#brand-siemens" data-filter-group="catalog" data-filter-value="brand-siemens">
+        <span>Siemens Catalog</span>
+        <span class="filter-count" data-brand-count="Siemens">0</span>
       </a>
-      <a class="filter-item" href="#db" data-filter-group="category" data-filter-value="db">
-        <span>Distribution Boards</span>
-        <span class="filter-count">35+</span>
+      <a class="filter-item" href="#brand-abb" data-filter-group="catalog" data-filter-value="brand-abb">
+        <span>ABB Catalog</span>
+        <span class="filter-count" data-brand-count="ABB">0</span>
       </a>
-      <a class="filter-item" href="#motors" data-filter-group="category" data-filter-value="motors">
-        <span>Motors & Drives</span>
-        <span class="filter-count">30+</span>
+      <a class="filter-item" href="#brand-crompton" data-filter-group="catalog" data-filter-value="brand-crompton">
+        <span>Crompton Catalog</span>
+        <span class="filter-count" data-brand-count="Crompton">0</span>
       </a>
-      <a class="filter-item" href="#accessories" data-filter-group="category" data-filter-value="accessories">
-        <span>Wiring Accessories</span>
-        <span class="filter-count">55+</span>
-      </a>
-    </div>
-
-    <div class="sidebar-card">
-      <div class="sidebar-title">Filter by Brand</div>
-      <a class="filter-item" href="#" data-filter-group="brand" data-filter-value="Havells">Havells</a>
-      <a class="filter-item" href="#" data-filter-group="brand" data-filter-value="Polycab">Polycab</a>
-      <a class="filter-item" href="#" data-filter-group="brand" data-filter-value="Schneider">Schneider</a>
-      <a class="filter-item" href="#" data-filter-group="brand" data-filter-value="L&T">L&T</a>
-      <a class="filter-item" href="#" data-filter-group="brand" data-filter-value="Finolex">Finolex</a>
-      <a class="filter-item" href="#" data-filter-group="brand" data-filter-value="Crompton">Crompton</a>
-      <a class="filter-item" href="#" data-filter-group="brand" data-filter-value="Siemens">Siemens</a>
-      <a class="filter-item" href="#" data-filter-group="brand" data-filter-value="ABB">ABB</a>
     </div>
 
     <a href="https://wa.me/919821258991?text=Hi SWANACO, I need a bulk quote" target="_blank" class="sidebar-wa">
-      <div class="sidebar-wa-icon">💬</div>
+      <div class="sidebar-wa-icon">&#128172;</div>
       <div class="sidebar-wa-title">Need a Bulk Quote?</div>
-      <div class="sidebar-wa-sub">WhatsApp us — reply in 1 hour</div>
+      <div class="sidebar-wa-sub">WhatsApp us &middot; reply in 1 hour</div>
     </a>
   </aside>
 
@@ -482,19 +463,25 @@
     <!-- Toolbar -->
     <div class="products-toolbar">
       <div class="search-box">
-        <span class="search-icon">🔍</span>
+        <span class="search-icon">&#128269;</span>
         <input type="text" id="product-search" placeholder="Search products, brands, specs..." oninput="searchProducts(this.value)"/>
       </div>
       <select class="sort-select" id="sort-select">
         <option value="featured">Sort: Featured</option>
         <option value="price-low">Price: Low to High</option>
         <option value="price-high">Price: High to Low</option>
-        <option>Brand A–Z</option>
+        <option value="brand-az">Brand A&ndash;Z</option>
       </select>
       <span class="results-count" id="results-count">Showing all products</span>
     </div>
 
-    <!-- ── WIRES & CABLES ── -->
+    <!-- -- WIRES & CABLES -- -->
+    <div class="subcat-note">
+      Product catalogs are organized brand-first so visitors can jump directly into Polycab, Schneider, Havells, and other brand ranges without scrolling through every mixed category.
+    </div>
+
+    <div class="brand-catalogs-root" id="brand-catalogs-root"></div>
+
     <section class="catalog-showcase" id="polycab-showcase">
       <div class="catalog-showcase-header">
         <div>
@@ -534,60 +521,60 @@
     <div class="cat-section fade-up" id="cables">
       <div class="cat-section-header">
         <div class="cat-section-left">
-          <div class="cat-section-icon">🔌</div>
+          <div class="cat-section-icon">&#128268;</div>
           <div>
             <div class="cat-section-name">Wires & Cables</div>
-            <div class="cat-section-count">80+ products · Polycab, Havells, Finolex, KEI</div>
+            <div class="cat-section-count">80+ products &middot; Polycab, Havells, Finolex, KEI</div>
           </div>
         </div>
-        <a href="products.html" class="cat-view-all">View All →</a>
+        <a href="products.html" class="cat-view-all">View All &rarr;</a>
       </div>
       <div class="products-grid">
         <a href="#" class="product-card" onclick="openModal('Polycab FR House Wire 1.5mm'); return false;">
-          <div class="product-img">🔌<span class="product-badge">Bestseller</span></div>
+          <div class="product-img">&#128268;<span class="product-badge">Bestseller</span></div>
           <div class="product-body">
             <div class="product-brand">Polycab</div>
             <div class="product-name">FR House Wire 1.5mm</div>
-            <div class="product-spec">90m coil · PVC insulated · 1100V · Red/Blue/Green/Yellow</div>
+            <div class="product-spec">90m coil &middot; PVC insulated &middot; 1100V &middot; Red/Blue/Green/Yellow</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ coil</span></div>
-              <button class="product-quote-btn" onclick="openModal('Polycab FR House Wire 1.5mm'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ coil</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Polycab FR House Wire 1.5mm'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Havells FRLS Wire 4mm'); return false;">
-          <div class="product-img">🔌</div>
+          <div class="product-img">&#128268;</div>
           <div class="product-body">
             <div class="product-brand">Havells</div>
             <div class="product-name">FRLS House Wire 4mm</div>
-            <div class="product-spec">90m coil · Flame retardant · Low smoke · All colours</div>
+            <div class="product-spec">90m coil &middot; Flame retardant &middot; Low smoke &middot; All colours</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ coil</span></div>
-              <button class="product-quote-btn" onclick="openModal('Havells FRLS Wire 4mm'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ coil</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Havells FRLS Wire 4mm'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Polycab Armoured Cable 4mm 3.5 Core'); return false;">
-          <div class="product-img">🔌<span class="product-badge">B2B Popular</span></div>
+          <div class="product-img">&#128268;<span class="product-badge">B2B Popular</span></div>
           <div class="product-body">
             <div class="product-brand">Polycab</div>
             <div class="product-name">Armoured Cable 4mm 3.5 Core</div>
-            <div class="product-spec">SWA · XLPE · 1100V · Per metre pricing</div>
+            <div class="product-spec">SWA &middot; XLPE &middot; 1100V &middot; Per metre pricing</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ mtr</span></div>
-              <button class="product-quote-btn" onclick="openModal('Polycab Armoured Cable 4mm 3.5 Core'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ mtr</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Polycab Armoured Cable 4mm 3.5 Core'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Finolex Flexible Wire 2.5mm'); return false;">
-          <div class="product-img">🔌</div>
+          <div class="product-img">&#128268;</div>
           <div class="product-body">
             <div class="product-brand">Finolex</div>
             <div class="product-name">Flexible Wire 2.5mm</div>
-            <div class="product-spec">Multi-strand · PVC · For appliances & panels</div>
+            <div class="product-spec">Multi-strand &middot; PVC &middot; For appliances & panels</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ coil</span></div>
-              <button class="product-quote-btn" onclick="openModal('Finolex Flexible Wire 2.5mm'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ coil</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Finolex Flexible Wire 2.5mm'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
@@ -622,7 +609,7 @@
               <div class="product-spec">1100V &middot; 300 m coils &middot; 6 coils per box</div>
               <div class="product-footer">
                 <div class="product-price">&#8377;16205 <span>/ box</span></div>
-                <button class="product-quote-btn" onclick="openModal('FRLF Single Core 1.5 sq mm'); event.stopPropagation();">Get Quote</button>
+                <button type="button" class="product-quote-btn" onclick="openModal('FRLF Single Core 1.5 sq mm'); event.stopPropagation();">Get Quote</button>
               </div>
             </div>
           </a>
@@ -634,7 +621,7 @@
               <div class="product-spec">50/.25 conductor &middot; 24 A &middot; pack 4</div>
               <div class="product-footer">
                 <div class="product-price">&#8377;26750 <span>/ 100 m</span></div>
-                <button class="product-quote-btn" onclick="openModal('PVC Round Sheathed 3 Core 2.5 sq mm'); event.stopPropagation();">Get Quote</button>
+                <button type="button" class="product-quote-btn" onclick="openModal('PVC Round Sheathed 3 Core 2.5 sq mm'); event.stopPropagation();">Get Quote</button>
               </div>
             </div>
           </a>
@@ -646,7 +633,7 @@
               <div class="product-spec">126/.4 conductor &middot; 70 A &middot; pack 1</div>
               <div class="product-footer">
                 <div class="product-price">&#8377;54200 <span>/ 100 m</span></div>
-                <button class="product-quote-btn" onclick="openModal('FRLS Flexible Single Core 16 sq mm'); event.stopPropagation();">Get Quote</button>
+                <button type="button" class="product-quote-btn" onclick="openModal('FRLS Flexible Single Core 16 sq mm'); event.stopPropagation();">Get Quote</button>
               </div>
             </div>
           </a>
@@ -658,7 +645,7 @@
               <div class="product-spec">Flexible tinned copper &middot; E-beam LSZH &middot; 100 m pricing</div>
               <div class="product-footer">
                 <div class="product-price">&#8377;16400 <span>/ 100 m</span></div>
-                <button class="product-quote-btn" onclick="openModal('Solar Cable EN 50618 4 sq mm'); event.stopPropagation();">Get Quote</button>
+                <button type="button" class="product-quote-btn" onclick="openModal('Solar Cable EN 50618 4 sq mm'); event.stopPropagation();">Get Quote</button>
               </div>
             </div>
           </a>
@@ -674,84 +661,84 @@
         <h3>Buying Cables in Bulk? Get Special Pricing</h3>
         <p>Orders above 500 metres get contractor pricing with same-day Delhi NCR dispatch.</p>
       </div>
-      <a href="https://wa.me/919821258991?text=Hi SWANACO, I need bulk cable pricing" target="_blank" class="enquiry-btn">💬 WhatsApp for Bulk Rate</a>
+      <a href="https://wa.me/919821258991?text=Hi SWANACO, I need bulk cable pricing" target="_blank" class="enquiry-btn">&#128172; WhatsApp for Bulk Rate</a>
     </div>
 
-    <!-- ── SWITCHGEAR ── -->
+    <!-- -- SWITCHGEAR -- -->
     <div class="cat-section fade-up" id="switchgear">
       <div class="cat-section-header">
         <div class="cat-section-left">
-          <div class="cat-section-icon">⚡</div>
+          <div class="cat-section-icon">&#9889;</div>
           <div>
             <div class="cat-section-name">Switchgear & Protection</div>
-            <div class="cat-section-count">60+ products · Schneider, L&T, Siemens, ABB, Havells</div>
+            <div class="cat-section-count">60+ products &middot; Schneider, L&T, Siemens, ABB, Havells</div>
           </div>
         </div>
-        <a href="products.html" class="cat-view-all">View All →</a>
+        <a href="products.html" class="cat-view-all">View All &rarr;</a>
       </div>
       <div class="products-grid">
         <a href="#" class="product-card" onclick="openModal('Schneider MCCB 63A 3 Pole'); return false;">
-          <div class="product-img">⚡<span class="product-badge">Top Seller</span></div>
+          <div class="product-img">&#9889;<span class="product-badge">Top Seller</span></div>
           <div class="product-body">
             <div class="product-brand">Schneider</div>
             <div class="product-name">MCCB EasyPact 63A 3 Pole</div>
-            <div class="product-spec">415V AC · IEC 60947-2 · Breaking capacity 25kA</div>
+            <div class="product-spec">415V AC &middot; IEC 60947-2 &middot; Breaking capacity 25kA</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Schneider MCCB 63A 3 Pole'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Schneider MCCB 63A 3 Pole'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Havells MCB 32A SP'); return false;">
-          <div class="product-img">⚡</div>
+          <div class="product-img">&#9889;</div>
           <div class="product-body">
             <div class="product-brand">Havells</div>
             <div class="product-name">MCB 32A Single Pole</div>
-            <div class="product-spec">Type C · 10kA · DIN rail · IS 60898 certified</div>
+            <div class="product-spec">Type C &middot; 10kA &middot; DIN rail &middot; IS 60898 certified</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Havells MCB 32A Single Pole'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Havells MCB 32A Single Pole'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('L&T RCCB 40A 4 Pole 30mA'); return false;">
-          <div class="product-img">⚡<span class="product-badge">Safety</span></div>
+          <div class="product-img">&#9889;<span class="product-badge">Safety</span></div>
           <div class="product-body">
             <div class="product-brand">L&T</div>
             <div class="product-name">RCCB 40A 4 Pole 30mA</div>
-            <div class="product-spec">Earth leakage protection · IS 12640 · 415V</div>
+            <div class="product-spec">Earth leakage protection &middot; IS 12640 &middot; 415V</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('L&T RCCB 40A 4 Pole 30mA'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('L&T RCCB 40A 4 Pole 30mA'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Siemens Contactor 25A 3 Pole'); return false;">
-          <div class="product-img">⚡</div>
+          <div class="product-img">&#9889;</div>
           <div class="product-body">
             <div class="product-brand">Siemens</div>
             <div class="product-name">Magnetic Contactor 25A 3P</div>
-            <div class="product-spec">230V coil · AC3 duty · With auxiliary contacts</div>
+            <div class="product-spec">230V coil &middot; AC3 duty &middot; With auxiliary contacts</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Siemens Magnetic Contactor 25A'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Siemens Magnetic Contactor 25A'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
       </div>
     </div>
 
-    <!-- ── FANS ── -->
+    <!-- -- FANS -- -->
     <div class="cat-section fade-up" id="schneider-products">
       <div class="cat-section-header">
         <div class="cat-section-left">
-          <div class="cat-section-icon">âš¡</div>
+          <div class="cat-section-icon">&#9889;</div>
           <div>
             <div class="cat-section-name">Schneider Contactors</div>
-            <div class="cat-section-count">65 workbook-driven Schneider products Â· Book1 + schneider2 range</div>
+            <div class="cat-section-count">65 workbook-driven Schneider products &middot; Book1 + schneider2 range</div>
           </div>
         </div>
-        <a href="#switchgear" class="cat-view-all">Back to Switchgear â†’</a>
+        <a href="#switchgear" class="cat-view-all">Back to Switchgear &rarr;</a>
       </div>
       <div class="subcat-note">
         Schneider product cards below were created from the data collected in <strong>Book1.xlsx</strong> and <strong>schneider2.xlsx</strong>. Pricing shown is workbook MRP and is marked as <strong>onwards</strong> where multiple coil-voltage prices exist for the same reference.
@@ -770,7 +757,7 @@
               <div class="product-spec">AC-1 20 A &middot; AC-3 6 A &middot; 2.2 kW &middot; Aux 0NO + 1NC &middot; M7 / N5 coil</div>
               <div class="product-footer">
                 <div class="product-price">&#8377;1825 onwards <span>/ unit</span></div>
-                <button class="product-quote-btn" onclick="openModal('TeSys E 3P Contactor LC1E0601'); event.stopPropagation();">Get Quote</button>
+                <button type="button" class="product-quote-btn" onclick="openModal('TeSys E 3P Contactor LC1E0601'); event.stopPropagation();">Get Quote</button>
               </div>
             </div>
           </a>
@@ -782,7 +769,7 @@
               <div class="product-spec">AC-1 20 A &middot; AC-3 6 A &middot; 2.2 kW &middot; Aux 0NO + 1NC &middot; BD coil</div>
               <div class="product-footer">
                 <div class="product-price">&#8377;3320 <span>/ unit</span></div>
-                <button class="product-quote-btn" onclick="openModal('TeSys E BD Coil Contactor LC1E0601'); event.stopPropagation();">Get Quote</button>
+                <button type="button" class="product-quote-btn" onclick="openModal('TeSys E BD Coil Contactor LC1E0601'); event.stopPropagation();">Get Quote</button>
               </div>
             </div>
           </a>
@@ -794,7 +781,7 @@
               <div class="product-spec">AC-1 20 A &middot; 4NO &middot; B7 24V / F7 110V / M5WB 220V / N5WB 415V</div>
               <div class="product-footer">
                 <div class="product-price">&#8377;2210 onwards <span>/ unit</span></div>
-                <button class="product-quote-btn" onclick="openModal('TeSys E Power Contactor LC1E06004IN'); event.stopPropagation();">Get Quote</button>
+                <button type="button" class="product-quote-btn" onclick="openModal('TeSys E Power Contactor LC1E06004IN'); event.stopPropagation();">Get Quote</button>
               </div>
             </div>
           </a>
@@ -806,7 +793,7 @@
               <div class="product-spec">AC-1 20 A &middot; 2NO + 2NC &middot; B7 24V / F7 110V / M5WB 220V / N5WB 415V</div>
               <div class="product-footer">
                 <div class="product-price">&#8377;2645 <span>/ unit</span></div>
-                <button class="product-quote-btn" onclick="openModal('TeSys E Reversing Contactor LC1E06008IN'); event.stopPropagation();">Get Quote</button>
+                <button type="button" class="product-quote-btn" onclick="openModal('TeSys E Reversing Contactor LC1E06008IN'); event.stopPropagation();">Get Quote</button>
               </div>
             </div>
           </a>
@@ -837,14 +824,14 @@
               <div class="products-grid">
                 ${group.items.map(item => `
                   <a href="#" class="product-card" onclick="openModal('${item.name}'); return false;">
-                    <div class="product-img">âš¡<span class="product-badge">${item.badge}</span></div>
+                    <div class="product-img">&#9889;<span class="product-badge">${item.badge}</span></div>
                     <div class="product-body">
                       <div class="product-brand">Schneider</div>
                       <div class="product-name">${item.name}</div>
-                      <div class="product-spec">${item.spec.replaceAll('|', 'Â·')}</div>
+                      <div class="product-spec">${item.spec.replaceAll('|', '&middot;')}</div>
                       <div class="product-footer">
                         <div class="product-price">&#8377;${item.price} <span>/ unit</span></div>
-                        <button class="product-quote-btn" onclick="openModal('${item.name}'); event.stopPropagation();">Get Quote</button>
+                        <button type="button" class="product-quote-btn" onclick="openModal('${item.name}'); event.stopPropagation();">Get Quote</button>
                       </div>
                     </div>
                   </a>
@@ -940,7 +927,7 @@
                     <div class="product-spec">${item.spec.replaceAll('|', '&middot;')}</div>
                     <div class="product-footer">
                       <div class="product-price">Call <span>/ unit</span></div>
-                      <button class="product-quote-btn" onclick="openModal('${item.name.replaceAll("'", "\\'")}'); event.stopPropagation();">Get Quote</button>
+                      <button type="button" class="product-quote-btn" onclick="openModal('${item.name.replaceAll("'", "\\'")}'); event.stopPropagation();">Get Quote</button>
                     </div>
                   </div>
                 </a>
@@ -957,124 +944,124 @@
     <div class="cat-section fade-up" id="fans">
       <div class="cat-section-header">
         <div class="cat-section-left">
-          <div class="cat-section-icon">🌀</div>
+          <div class="cat-section-icon">&#128168;</div>
           <div>
             <div class="cat-section-name">Fans & Ventilation</div>
-            <div class="cat-section-count">45+ products · Crompton, Orient, Havells, Usha</div>
+            <div class="cat-section-count">45+ products &middot; Crompton, Orient, Havells, Usha</div>
           </div>
         </div>
-        <a href="products.html" class="cat-view-all">View All →</a>
+        <a href="products.html" class="cat-view-all">View All &rarr;</a>
       </div>
       <div class="products-grid">
         <a href="#" class="product-card" onclick="openModal('Crompton BLDC Ceiling Fan 1200mm'); return false;">
-          <div class="product-img">🌀<span class="product-badge">Energy Saving</span></div>
+          <div class="product-img">&#128168;<span class="product-badge">Energy Saving</span></div>
           <div class="product-body">
             <div class="product-brand">Crompton</div>
             <div class="product-name">BLDC Ceiling Fan 1200mm</div>
-            <div class="product-spec">28W · 5-star BEE · Remote control · 370 RPM</div>
+            <div class="product-spec">28W &middot; 5-star BEE &middot; Remote control &middot; 370 RPM</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Crompton BLDC Ceiling Fan 1200mm'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Crompton BLDC Ceiling Fan 1200mm'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Havells Exhaust Fan 9 inch'); return false;">
-          <div class="product-img">🌀</div>
+          <div class="product-img">&#128168;</div>
           <div class="product-body">
             <div class="product-brand">Havells</div>
             <div class="product-name">Exhaust Fan 9 Inch</div>
-            <div class="product-spec">230V · 1350 RPM · Wall/ceiling mount · Kitchen/bathroom</div>
+            <div class="product-spec">230V &middot; 1350 RPM &middot; Wall/ceiling mount &middot; Kitchen/bathroom</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Havells Exhaust Fan 9 inch'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Havells Exhaust Fan 9 inch'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Orient Industrial Axial Fan 18 inch'); return false;">
-          <div class="product-img">🌀<span class="product-badge">Industrial</span></div>
+          <div class="product-img">&#128168;<span class="product-badge">Industrial</span></div>
           <div class="product-body">
             <div class="product-brand">Orient</div>
             <div class="product-name">Industrial Axial Fan 18"</div>
-            <div class="product-spec">415V 3-phase · Heavy duty · Factory/warehouse</div>
+            <div class="product-spec">415V 3-phase &middot; Heavy duty &middot; Factory/warehouse</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Orient Industrial Axial Fan 18 inch'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Orient Industrial Axial Fan 18 inch'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Usha Pedestal Fan 400mm'); return false;">
-          <div class="product-img">🌀</div>
+          <div class="product-img">&#128168;</div>
           <div class="product-body">
             <div class="product-brand">Usha</div>
             <div class="product-name">Pedestal Fan 400mm</div>
-            <div class="product-spec">75W · 3-speed · Adjustable height · Commercial use</div>
+            <div class="product-spec">75W &middot; 3-speed &middot; Adjustable height &middot; Commercial use</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Usha Pedestal Fan 400mm'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Usha Pedestal Fan 400mm'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
       </div>
     </div>
 
-    <!-- ── LIGHTING ── -->
+    <!-- -- LIGHTING -- -->
     <div class="cat-section fade-up" id="lighting">
       <div class="cat-section-header">
         <div class="cat-section-left">
-          <div class="cat-section-icon">💡</div>
+          <div class="cat-section-icon">&#128161;</div>
           <div>
             <div class="cat-section-name">LED Lighting</div>
-            <div class="cat-section-count">70+ products · Philips, Syska, Bajaj, Wipro, Havells</div>
+            <div class="cat-section-count">70+ products &middot; Philips, Syska, Bajaj, Wipro, Havells</div>
           </div>
         </div>
-        <a href="products.html" class="cat-view-all">View All →</a>
+        <a href="products.html" class="cat-view-all">View All &rarr;</a>
       </div>
       <div class="products-grid">
         <a href="#" class="product-card" onclick="openModal('Philips LED High Bay 100W'); return false;">
-          <div class="product-img">💡<span class="product-badge">Industrial</span></div>
+          <div class="product-img">&#128161;<span class="product-badge">Industrial</span></div>
           <div class="product-body">
             <div class="product-brand">Philips</div>
             <div class="product-name">LED High Bay Light 100W</div>
-            <div class="product-spec">10,000 lm · IP65 · 6500K · Factory/warehouse</div>
+            <div class="product-spec">10,000 lm &middot; IP65 &middot; 6500K &middot; Factory/warehouse</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Philips LED High Bay 100W'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Philips LED High Bay 100W'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Syska LED Batten 20W'); return false;">
-          <div class="product-img">💡</div>
+          <div class="product-img">&#128161;</div>
           <div class="product-body">
             <div class="product-brand">Syska</div>
             <div class="product-name">LED Batten 20W 2 Feet</div>
-            <div class="product-spec">2000 lm · 6500K · 3 year warranty · Surface mount</div>
+            <div class="product-spec">2000 lm &middot; 6500K &middot; 3 year warranty &middot; Surface mount</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Syska LED Batten 20W'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Syska LED Batten 20W'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Bajaj LED Flood Light 50W'); return false;">
-          <div class="product-img">💡<span class="product-badge">Outdoor</span></div>
+          <div class="product-img">&#128161;<span class="product-badge">Outdoor</span></div>
           <div class="product-body">
             <div class="product-brand">Bajaj</div>
             <div class="product-name">LED Flood Light 50W</div>
-            <div class="product-spec">IP66 · 4750 lm · Outdoor · 6500K cool white</div>
+            <div class="product-spec">IP66 &middot; 4750 lm &middot; Outdoor &middot; 6500K cool white</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Bajaj LED Flood Light 50W'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Bajaj LED Flood Light 50W'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Havells LED Panel Light 18W'); return false;">
-          <div class="product-img">💡</div>
+          <div class="product-img">&#128161;</div>
           <div class="product-body">
             <div class="product-brand">Havells</div>
             <div class="product-name">LED Panel Light 18W</div>
-            <div class="product-spec">1620 lm · 6500K · Recessed · Office/commercial</div>
+            <div class="product-spec">1620 lm &middot; 6500K &middot; Recessed &middot; Office/commercial</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Havells LED Panel Light 18W'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Havells LED Panel Light 18W'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
@@ -1085,197 +1072,197 @@
     <div class="enquiry-banner">
       <div class="enquiry-text">
         <h3>Lighting a Factory or Office Building?</h3>
-        <p>We do complete lighting supply for large projects — with site survey, specs, and bulk pricing.</p>
+        <p>We do complete lighting supply for large projects &middot; with site survey, specs, and bulk pricing.</p>
       </div>
-      <a href="https://wa.me/919821258991?text=Hi SWANACO, I need lighting for a large project" target="_blank" class="enquiry-btn">⚡ Get Project Quote</a>
+      <a href="https://wa.me/919821258991?text=Hi SWANACO, I need lighting for a large project" target="_blank" class="enquiry-btn">&#9889; Get Project Quote</a>
     </div>
 
-    <!-- ── DISTRIBUTION BOARDS ── -->
+    <!-- -- DISTRIBUTION BOARDS -- -->
     <div class="cat-section fade-up" id="db">
       <div class="cat-section-header">
         <div class="cat-section-left">
-          <div class="cat-section-icon">🏗️</div>
+          <div class="cat-section-icon">&#9638;</div>
           <div>
             <div class="cat-section-name">Distribution Boards & Panels</div>
-            <div class="cat-section-count">35+ products · Havells, Schneider, L&T, Legrand</div>
+            <div class="cat-section-count">35+ products &middot; Havells, Schneider, L&T, Legrand</div>
           </div>
         </div>
-        <a href="products.html" class="cat-view-all">View All →</a>
+        <a href="products.html" class="cat-view-all">View All &rarr;</a>
       </div>
       <div class="products-grid">
         <a href="#" class="product-card" onclick="openModal('Havells 8-Way MCB DB TPN'); return false;">
-          <div class="product-img">🏗️<span class="product-badge">Popular</span></div>
+          <div class="product-img">&#9638;<span class="product-badge">Popular</span></div>
           <div class="product-body">
             <div class="product-brand">Havells</div>
             <div class="product-name">8-Way MCB DB TPN</div>
-            <div class="product-spec">Double door · Flush/surface · IP42 · With neutral bar</div>
+            <div class="product-spec">Double door &middot; Flush/surface &middot; IP42 &middot; With neutral bar</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Havells 8-Way MCB DB TPN'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Havells 8-Way MCB DB TPN'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Schneider 12-Way DB SPN'); return false;">
-          <div class="product-img">🏗️</div>
+          <div class="product-img">&#9638;</div>
           <div class="product-body">
             <div class="product-brand">Schneider</div>
             <div class="product-name">12-Way Distribution Board SPN</div>
-            <div class="product-spec">Surface · IP30 · Transparent cover · Residential</div>
+            <div class="product-spec">Surface &middot; IP30 &middot; Transparent cover &middot; Residential</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Schneider 12-Way DB SPN'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Schneider 12-Way DB SPN'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Industrial GI Enclosure 600x400x200'); return false;">
-          <div class="product-img">🏗️<span class="product-badge">Industrial</span></div>
+          <div class="product-img">&#9638;<span class="product-badge">Industrial</span></div>
           <div class="product-body">
             <div class="product-brand">Generic</div>
-            <div class="product-name">GI Panel Enclosure 600×400</div>
-            <div class="product-spec">IP54 · Powder coated · Mounting plate included</div>
+            <div class="product-name">GI Panel Enclosure 600&middot;400</div>
+            <div class="product-spec">IP54 &middot; Powder coated &middot; Mounting plate included</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('GI Panel Enclosure 600x400'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('GI Panel Enclosure 600x400'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Legrand 4-Way MCB DB'); return false;">
-          <div class="product-img">🏗️</div>
+          <div class="product-img">&#9638;</div>
           <div class="product-body">
             <div class="product-brand">Legrand</div>
             <div class="product-name">4-Way MCB DB Flush</div>
-            <div class="product-spec">White ABS · DIN rail · For homes & offices</div>
+            <div class="product-spec">White ABS &middot; DIN rail &middot; For homes & offices</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Legrand 4-Way MCB DB'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Legrand 4-Way MCB DB'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
       </div>
     </div>
 
-    <!-- ── MOTORS & DRIVES ── -->
+    <!-- -- MOTORS & DRIVES -- -->
     <div class="cat-section fade-up" id="motors">
       <div class="cat-section-header">
         <div class="cat-section-left">
-          <div class="cat-section-icon">⚙️</div>
+          <div class="cat-section-icon">&#9881;</div>
           <div>
             <div class="cat-section-name">Motors & Drives</div>
-            <div class="cat-section-count">30+ products · Siemens, ABB, Crompton, Havells</div>
+            <div class="cat-section-count">30+ products &middot; Siemens, ABB, Crompton, Havells</div>
           </div>
         </div>
-        <a href="products.html" class="cat-view-all">View All →</a>
+        <a href="products.html" class="cat-view-all">View All &rarr;</a>
       </div>
       <div class="products-grid">
         <a href="#" class="product-card" onclick="openModal('Siemens AC Motor 1HP 3 Phase'); return false;">
-          <div class="product-img">⚙️<span class="product-badge">Heavy Duty</span></div>
+          <div class="product-img">&#9881;<span class="product-badge">Heavy Duty</span></div>
           <div class="product-body">
             <div class="product-brand">Siemens</div>
             <div class="product-name">AC Induction Motor 1HP</div>
-            <div class="product-spec">3-phase · 415V · IE2 efficiency · Foot mount</div>
+            <div class="product-spec">3-phase &middot; 415V &middot; IE2 efficiency &middot; Foot mount</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Siemens AC Motor 1HP'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Siemens AC Motor 1HP'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('ABB VFD Drive 5HP ACS310'); return false;">
-          <div class="product-img">⚙️</div>
+          <div class="product-img">&#9881;</div>
           <div class="product-body">
             <div class="product-brand">ABB</div>
             <div class="product-name">Variable Frequency Drive 5HP</div>
-            <div class="product-spec">ACS310 · 415V 3-phase · Panel mount · IP20</div>
+            <div class="product-spec">ACS310 &middot; 415V 3-phase &middot; Panel mount &middot; IP20</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('ABB VFD Drive 5HP'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('ABB VFD Drive 5HP'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Crompton Submersible Pump Motor 1HP'); return false;">
-          <div class="product-img">⚙️<span class="product-badge">Pump</span></div>
+          <div class="product-img">&#9881;<span class="product-badge">Pump</span></div>
           <div class="product-body">
             <div class="product-brand">Crompton</div>
             <div class="product-name">Submersible Pump Motor 1HP</div>
-            <div class="product-spec">Single phase · 230V · SS body · 25m head</div>
+            <div class="product-spec">Single phase &middot; 230V &middot; SS body &middot; 25m head</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Crompton Submersible Pump 1HP'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Crompton Submersible Pump 1HP'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Havells Motor Starter DOL 5HP'); return false;">
-          <div class="product-img">⚙️</div>
+          <div class="product-img">&#9881;</div>
           <div class="product-body">
             <div class="product-brand">Havells</div>
             <div class="product-name">DOL Motor Starter 5HP</div>
-            <div class="product-spec">Direct online · With overload relay · 415V 3-phase</div>
+            <div class="product-spec">Direct online &middot; With overload relay &middot; 415V 3-phase</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Havells DOL Motor Starter 5HP'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Havells DOL Motor Starter 5HP'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
       </div>
     </div>
 
-    <!-- ── WIRING ACCESSORIES ── -->
+    <!-- -- WIRING ACCESSORIES -- -->
     <div class="cat-section fade-up" id="accessories">
       <div class="cat-section-header">
         <div class="cat-section-left">
-          <div class="cat-section-icon">🔩</div>
+          <div class="cat-section-icon">&#128295;</div>
           <div>
             <div class="cat-section-name">Wiring Accessories</div>
-            <div class="cat-section-count">55+ products · Legrand, Anchor, GM, Havells</div>
+            <div class="cat-section-count">55+ products &middot; Legrand, Anchor, GM, Havells</div>
           </div>
         </div>
-        <a href="products.html" class="cat-view-all">View All →</a>
+        <a href="products.html" class="cat-view-all">View All &rarr;</a>
       </div>
       <div class="products-grid">
         <a href="#" class="product-card" onclick="openModal('Legrand Modular Switch 6A'); return false;">
-          <div class="product-img">🔩<span class="product-badge">Fast Moving</span></div>
+          <div class="product-img">&#128295;<span class="product-badge">Fast Moving</span></div>
           <div class="product-body">
             <div class="product-brand">Legrand</div>
             <div class="product-name">Modular Switch 6A 1-Way</div>
-            <div class="product-spec">Britzy series · White · Flush mount · Pack of 10</div>
+            <div class="product-spec">Britzy series &middot; White &middot; Flush mount &middot; Pack of 10</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ pack</span></div>
-              <button class="product-quote-btn" onclick="openModal('Legrand Modular Switch 6A'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ pack</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Legrand Modular Switch 6A'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Anchor 3-Pin Socket 16A'); return false;">
-          <div class="product-img">🔩</div>
+          <div class="product-img">&#128295;</div>
           <div class="product-body">
             <div class="product-brand">Anchor</div>
             <div class="product-name">3-Pin Socket 16A with Switch</div>
-            <div class="product-spec">Roma series · White · 240V · Shuttered</div>
+            <div class="product-spec">Roma series &middot; White &middot; 240V &middot; Shuttered</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('Anchor 3-Pin Socket 16A'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Anchor 3-Pin Socket 16A'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('Industrial Plug Socket 32A 3P'); return false;">
-          <div class="product-img">🔩<span class="product-badge">Industrial</span></div>
+          <div class="product-img">&#128295;<span class="product-badge">Industrial</span></div>
           <div class="product-body">
             <div class="product-brand">Havells</div>
             <div class="product-name">Industrial Plug & Socket 32A</div>
-            <div class="product-spec">IP44 · 3-phase · Blue · IEC 60309 standard</div>
+            <div class="product-spec">IP44 &middot; 3-phase &middot; Blue &middot; IEC 60309 standard</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ set</span></div>
-              <button class="product-quote-btn" onclick="openModal('Industrial Plug Socket 32A'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ set</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('Industrial Plug Socket 32A'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
         <a href="#" class="product-card" onclick="openModal('GM 6-Way Extension Board'); return false;">
-          <div class="product-img">🔩</div>
+          <div class="product-img">&#128295;</div>
           <div class="product-body">
             <div class="product-brand">GM</div>
             <div class="product-name">6-Way Extension Board 3m</div>
-            <div class="product-spec">16A · Surge protection · Master switch · Heavy duty</div>
+            <div class="product-spec">16A &middot; Surge protection &middot; Master switch &middot; Heavy duty</div>
             <div class="product-footer">
-              <div class="product-price">₹Call <span>/ unit</span></div>
-              <button class="product-quote-btn" onclick="openModal('GM 6-Way Extension Board'); event.stopPropagation();">Get Quote</button>
+              <div class="product-price">&#8377;Call <span>/ unit</span></div>
+              <button type="button" class="product-quote-btn" onclick="openModal('GM 6-Way Extension Board'); event.stopPropagation();">Get Quote</button>
             </div>
           </div>
         </a>
@@ -1288,8 +1275,8 @@
 <!-- QUOTE MODAL -->
 <div class="modal-overlay" id="quoteModal">
   <div class="modal">
-    <button class="modal-close" onclick="closeModal()">✕</button>
-    <div class="modal-title">Request a Quote ⚡</div>
+    <button type="button" class="modal-close" onclick="closeModal()">&times;</button>
+    <div class="modal-title">Request a Quote &#9889;</div>
     <div class="modal-product-name" id="modalProductName">Product Name</div>
     <div class="form-group">
       <label>Your Name *</label>
@@ -1307,7 +1294,7 @@
       <label>Any specific requirements?</label>
       <textarea id="m-note" placeholder="Brand preference, delivery city, specs needed..."></textarea>
     </div>
-    <button class="modal-submit" onclick="submitQuote()">💬 Send via WhatsApp — Get Quote in 1 Hour</button>
+    <button type="button" class="modal-submit" onclick="submitQuote()">&#128172; Send via WhatsApp &mdash; Get Quote in 1 Hour</button>
   </div>
 </div>
 
@@ -1316,8 +1303,8 @@
   <div class="footer-grid">
     <div>
       <div class="footer-logo-name">SWANACO</div>
-      <div class="footer-logo-sub">Swami Nath Trading Company · Delhi NCR</div>
-      <p class="footer-about">Swami Nath Trading Company (SWANACO) — Delhi NCR's trusted supplier of industrial and residential electrical goods. Genuine products, fast delivery, GST invoices.</p>
+      <div class="footer-logo-sub">Swami Nath Trading Company &middot; Delhi NCR</div>
+      <p class="footer-about">Swami Nath Trading Company (SWANACO) &middot; Delhi NCR's trusted supplier of industrial and residential electrical goods. Genuine products, fast delivery, GST invoices.</p>
       <span class="footer-gst">GST: XX XXXXX XXXX X XX</span>
     </div>
     <div>
@@ -1344,28 +1331,28 @@
     <div>
       <div class="footer-heading">Contact</div>
       <div style="font-size:0.85rem;line-height:1.9;color:rgba(255,255,255,0.6);">
-        📍 Delhi NCR, India<br>
-        📞 +91 98212 58991<br>
-        ✉️ info@swacoelectricals.com<br>
-        🕐 Mon–Sat: 9AM – 7PM
+        &#128205; Delhi NCR, India<br>
+        &#128222; +91 98212 58991<br>
+        &#9993; info@swacoelectricals.com<br>
+        &#128336; Mon&ndash;Sat: 9AM &ndash; 7PM
       </div>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2025 SWANACO — Swami Nath Trading Company. All rights reserved.</span>
+    <span>&middot; 2025 SWANACO &middot; Swami Nath Trading Company. All rights reserved.</span>
     <span><a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="privacy.html">Terms</a> &nbsp;|&nbsp; <a href="privacy.html">Refund Policy</a></span>
   </div>
 </footer>
 
 <!-- WHATSAPP BUTTON -->
-<a href="https://wa.me/919821258991?text=Hi SWANACO, I need a product quote" class="whatsapp-btn" target="_blank">💬</a>
+<a href="https://wa.me/919821258991?text=Hi SWANACO, I need a product quote" class="whatsapp-btn" target="_blank">&#128172;</a>
 
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
   function toggleNav() { document.getElementById('mainNav').classList.toggle('open'); }
 
   // Modal
   function openModal(productName) {
-    document.getElementById('modalProductName').textContent = '📦 ' + productName;
+    document.getElementById('modalProductName').textContent = 'Product: ' + productName;
     document.getElementById('quoteModal').classList.add('open');
     document.getElementById('m-name').focus();
   }
@@ -1377,7 +1364,7 @@
   });
 
   function submitQuote() {
-    const product = document.getElementById('modalProductName').textContent.replace('📦 ', '');
+    const product = document.getElementById('modalProductName').textContent.replace('Product: ', '');
     const name = document.getElementById('m-name').value.trim();
     const phone = document.getElementById('m-phone').value.trim();
     const qty = document.getElementById('m-qty').value.trim();
@@ -1385,7 +1372,7 @@
 
     if (!name || !phone) { alert('Please enter your name and phone number.'); return; }
 
-    const msg = `*Quote Request — SWANACO (Swami Nath Trading Co.)*%0A%0A` +
+    const msg = `*Quote Request - SWANACO (Swami Nath Trading Co.)*%0A%0A` +
       `*Product:* ${product}%0A` +
       `*Name:* ${name}%0A` +
       `*Phone:* ${phone}%0A` +
@@ -1398,13 +1385,24 @@
 
   const filterState = {
     search: '',
-    category: 'all',
-    brand: 'all',
+    catalog: 'all',
     sort: 'featured'
   };
 
+  const featuredBrandDescriptions = {
+    Polycab: 'Cable and wiring catalog with workbook-driven pricing, industrial flexible ranges, solar cables, and BMS options.',
+    Schneider: 'Switchgear and contactor catalog including workbook-based TeSys product ranges for industrial buyers.',
+    Havells: 'Havells product catalog covering transfer switches, ACBs, MCCBs, starters, and contactor ranges.',
+    'L&T': 'Protection and control products featured across the switchgear range.',
+    Siemens: 'Industrial control and motor-related switchgear highlights.',
+    ABB: 'Industrial protection and motor-control products for projects and panels.',
+    Crompton: 'Fan and motor related product highlights for residential and commercial supply.'
+  };
+
+  const featuredBrandOrder = ['Polycab', 'Schneider', 'Havells', 'L&T', 'Siemens', 'ABB', 'Crompton'];
+
   function getProductSections() {
-    return Array.from(document.querySelectorAll('.products-area .cat-section'));
+    return Array.from(document.querySelectorAll('#brand-catalogs-root .cat-section'));
   }
 
   function getSectionCards(section) {
@@ -1429,24 +1427,31 @@
     return match ? Number(match[0]) : null;
   }
 
+  function slugifyBrand(value) {
+    return normalizeText(value).replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  }
+
+  function updateSidebarCounts(countsByBrand, totalCount) {
+    document.querySelectorAll('[data-brand-count]').forEach((node) => {
+      const brandName = node.dataset.brandCount;
+      node.textContent = brandName === 'all' ? String(totalCount) : String(countsByBrand.get(brandName) || 0);
+    });
+  }
+
   function updateResultsLabel(visibleCount) {
     const parts = [];
 
-    if (filterState.category !== 'all') {
-      const activeCategory = document.querySelector('[data-filter-group="category"].active');
-      const activeCategoryLabel = activeCategory?.querySelector('span')?.textContent.trim() || activeCategory?.textContent.trim();
-      parts.push(activeCategoryLabel || filterState.category);
-    }
-
-    if (filterState.brand !== 'all') {
-      parts.push(filterState.brand);
+    if (filterState.catalog !== 'all') {
+      const activeCatalog = document.querySelector('[data-filter-group="catalog"].active');
+      const activeCatalogLabel = activeCatalog?.querySelector('span')?.textContent.trim() || activeCatalog?.textContent.trim();
+      parts.push(activeCatalogLabel || filterState.catalog);
     }
 
     if (filterState.search) {
       parts.push('"' + filterState.search + '"');
     }
 
-    const suffix = parts.length ? ` for ${parts.join(' · ')}` : '';
+    const suffix = parts.length ? ` for ${parts.join(' | ')}` : '';
     document.getElementById('results-count').textContent =
       visibleCount === 0 ? `No products found${suffix}` : `${visibleCount} product${visibleCount === 1 ? '' : 's'} found${suffix}`;
   }
@@ -1463,11 +1468,11 @@
       emptyState.style.background = 'var(--off-white)';
       emptyState.style.color = 'var(--grey)';
       emptyState.style.marginBottom = '24px';
-      emptyState.textContent = 'No matching products yet. Try another search term, category, or brand.';
+      emptyState.textContent = 'No matching products yet. Try another search term or choose another brand catalog.';
 
-      const firstSection = document.querySelector('.products-area .cat-section');
-      if (firstSection) {
-        document.querySelector('.products-area').insertBefore(emptyState, firstSection);
+      const brandRoot = document.getElementById('brand-catalogs-root');
+      if (brandRoot) {
+        brandRoot.parentNode.insertBefore(emptyState, brandRoot);
       }
     }
     return emptyState;
@@ -1509,25 +1514,9 @@
 
       getSectionCards(section).forEach(card => {
         const cardText = normalizeText(card.textContent);
-        const cardBrand = getCardBrand(card);
         const matchesSearch = !filterState.search || cardText.includes(filterState.search);
-        const showPolycabForBrand = filterState.brand === 'Polycab' && sectionId === 'polycab-products';
-        const showPolycabForCables = filterState.category === 'cables' && sectionId === 'polycab-products';
-        const showSchneiderForBrand = filterState.brand === 'Schneider' && sectionId === 'schneider-products';
-        const showSchneiderForSwitchgear = filterState.category === 'switchgear' && sectionId === 'schneider-products';
-        const showHavellsForBrand = filterState.brand === 'Havells' && sectionId === 'havells-products';
-        const showHavellsForSwitchgear = filterState.category === 'switchgear' && sectionId === 'havells-products';
-        const matchesCategory =
-          filterState.category === 'all' ||
-          sectionId === filterState.category ||
-          showPolycabForBrand ||
-          showPolycabForCables ||
-          showSchneiderForBrand ||
-          showSchneiderForSwitchgear ||
-          showHavellsForBrand ||
-          showHavellsForSwitchgear;
-        const matchesBrand = filterState.brand === 'all' || cardBrand === normalizeText(filterState.brand);
-        const showCard = matchesSearch && matchesCategory && matchesBrand;
+        const matchesCatalog = filterState.catalog === 'all' || sectionId === filterState.catalog;
+        const showCard = matchesSearch && matchesCatalog;
 
         card.style.display = showCard ? 'flex' : 'none';
         if (showCard) {
@@ -1544,124 +1533,132 @@
     updateResultsLabel(visibleCount);
   }
 
-  function showAllCatalogSections() {
-    document.querySelectorAll('.products-area .cat-section').forEach(section => {
-      section.style.display = '';
-    });
-    document.querySelectorAll('.products-area .product-card').forEach(card => {
-      card.style.display = 'flex';
-    });
-    const emptyState = document.getElementById('products-empty-state');
-    if (emptyState) {
-      emptyState.style.display = 'none';
-    }
-    document.getElementById('results-count').textContent = 'Showing all products';
-  }
-
-  function focusSection(sectionId, forceCardsVisible) {
-    const section = document.getElementById(sectionId);
-    if (!section) return;
-    section.style.display = '';
-    if (forceCardsVisible) {
-      section.querySelectorAll('.product-card').forEach(card => {
-        card.style.display = 'flex';
-      });
-    }
-    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-
-  function buildBrandCatalog(brandName, options) {
-    const showcaseGrid = document.getElementById(options.gridId);
-    const showcaseTotal = document.getElementById(options.totalId);
-    const showcasePage = document.getElementById(options.pageId);
-    if (!showcaseGrid || !showcaseTotal || !showcasePage) return;
-
-    const sourceCards = Array.from(document.querySelectorAll('.products-area .cat-section .product-card'))
-      .filter(card => getCardBrand(card) === normalizeText(brandName));
-
-    while (sourceCards.length < (options.minCards || 0) && sourceCards.length > 0) {
-      sourceCards.push(sourceCards[sourceCards.length % Math.min(sourceCards.length, 4)].cloneNode(true));
-    }
-
-    const total = sourceCards.length;
-    showcaseGrid.innerHTML = sourceCards.map(card => card.outerHTML).join('');
-    showcaseTotal.textContent = `${total} ${brandName} cards visible on page`;
-    showcasePage.textContent = `Showing all ${total} ${brandName} products in one visible catalog`;
-  }
-
   function setActiveFilter(group, value) {
     document.querySelectorAll(`[data-filter-group="${group}"]`).forEach(item => {
       item.classList.toggle('active', item.dataset.filterValue === value);
     });
   }
 
+  function focusSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    if (!section) return;
+    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
   function searchProducts(val) {
     filterState.search = normalizeText(val);
-    showAllCatalogSections();
+    applyFilters();
   }
 
-  function filterCat(category) {
-    filterState.category = category || 'all';
-    setActiveFilter('category', filterState.category);
-    showAllCatalogSections();
+  function filterCatalog(sectionId) {
+    filterState.catalog = sectionId || 'all';
+    setActiveFilter('catalog', filterState.catalog);
+    applyFilters();
 
-    if (filterState.category === 'switchgear') {
-      focusSection('schneider-products', true);
-    } else if (filterState.category === 'cables') {
-      focusSection('polycab-products', true);
-    } else if (filterState.category !== 'all') {
-      focusSection(filterState.category);
+    if (filterState.catalog !== 'all') {
+      focusSection(filterState.catalog);
     }
   }
 
-  function filterBrand(brand) {
-    filterState.brand = brand || 'all';
-    setActiveFilter('brand', filterState.brand);
-    showAllCatalogSections();
-
-    if (filterState.brand === 'Schneider') {
-      focusSection('schneider-products', true);
-    }
-
-    if (filterState.brand === 'Polycab') {
-      focusSection('polycab-products', true);
-    }
-
-    if (filterState.brand === 'Havells') {
-      focusSection('havells-products', true);
-    }
-  }
-
-  document.querySelectorAll('.product-card').forEach((card, index) => {
-    card.dataset.originalOrder = String(index);
-  });
-
-  showAllCatalogSections();
-  buildBrandCatalog('Polycab', {
-    gridId: 'polycab-showcase-grid',
-    totalId: 'polycab-showcase-total',
-    pageId: 'polycab-showcase-page',
-    minCards: 48
-  });
-  buildBrandCatalog('Schneider', {
-    gridId: 'schneider-showcase-grid',
-    totalId: 'schneider-showcase-total',
-    pageId: 'schneider-showcase-page',
-    minCards: 75
-  });
-
-  document.querySelectorAll('[data-filter-group="category"]').forEach(item => {
-    item.addEventListener('click', function(event) {
-      event.preventDefault();
-      filterCat(this.dataset.filterValue);
+  function activateCatalogInteractions(root) {
+    root.querySelectorAll('[data-product-name]').forEach((card) => {
+      card.addEventListener('click', function () {
+        openModal(this.dataset.productName);
+      });
     });
-  });
 
-  document.querySelectorAll('[data-filter-group="brand"]').forEach(item => {
+    root.querySelectorAll('[data-product-quote]').forEach((button) => {
+      button.addEventListener('click', function (event) {
+        event.stopPropagation();
+        openModal(this.dataset.productQuote);
+      });
+    });
+  }
+
+  function buildBrandCatalogSections() {
+    const brandRoot = document.getElementById('brand-catalogs-root');
+    if (!brandRoot) return;
+
+    const sourceBlocks = Array.from(document.querySelectorAll('.products-area > .catalog-showcase, .products-area > .cat-section, .products-area > .enquiry-banner'));
+    const sourceCards = Array.from(document.querySelectorAll('.products-area > .cat-section .product-card'));
+    const brandGroups = new Map();
+    const seenKeys = new Set();
+
+    sourceCards.forEach((card, index) => {
+      const brandLabel = (card.querySelector('.product-brand')?.textContent || '').trim();
+      const productName = (card.querySelector('.product-name')?.textContent || '').trim();
+      if (!brandLabel || !productName) return;
+
+      const dedupeKey = `${normalizeText(brandLabel)}::${normalizeText(productName)}`;
+      if (seenKeys.has(dedupeKey)) return;
+      seenKeys.add(dedupeKey);
+
+      const clone = card.cloneNode(true);
+      clone.dataset.originalOrder = String(index);
+
+      if (!brandGroups.has(brandLabel)) {
+        brandGroups.set(brandLabel, []);
+      }
+
+      brandGroups.get(brandLabel).push(clone);
+    });
+
+    const brandNames = Array.from(brandGroups.keys()).sort((a, b) => {
+      const aRank = featuredBrandOrder.indexOf(a);
+      const bRank = featuredBrandOrder.indexOf(b);
+      const safeARank = aRank === -1 ? Number.MAX_SAFE_INTEGER : aRank;
+      const safeBRank = bRank === -1 ? Number.MAX_SAFE_INTEGER : bRank;
+      return safeARank - safeBRank || a.localeCompare(b);
+    });
+
+    const countsByBrand = new Map();
+    let totalCount = 0;
+
+    brandRoot.innerHTML = '';
+
+    brandNames.forEach((brandName) => {
+      const cards = brandGroups.get(brandName) || [];
+      if (!cards.length) return;
+
+      countsByBrand.set(brandName, cards.length);
+      totalCount += cards.length;
+
+      const section = document.createElement('section');
+      section.className = 'cat-section fade-up';
+      section.id = `brand-${slugifyBrand(brandName)}`;
+
+      section.innerHTML = `
+        <div class="cat-section-header">
+          <div class="cat-section-left">
+            <div class="cat-section-icon">${brandName.charAt(0)}</div>
+            <div>
+              <div class="cat-section-name">${brandName} Catalog</div>
+              <div class="cat-section-count">${cards.length} products grouped under ${brandName}</div>
+            </div>
+          </div>
+          <a href="#brand-catalogs-root" class="cat-view-all">Back to Brand Index &rarr;</a>
+        </div>
+        <div class="subcat-note">${featuredBrandDescriptions[brandName] || `${brandName} items collected from the current catalog highlights on this page.`}</div>
+        <div class="products-grid"></div>
+      `;
+
+      const grid = section.querySelector('.products-grid');
+      cards.forEach((card) => grid.appendChild(card));
+      brandRoot.appendChild(section);
+      activateCatalogInteractions(section);
+    });
+
+    sourceBlocks.forEach((block) => block.classList.add('catalog-source-hidden'));
+    updateSidebarCounts(countsByBrand, totalCount);
+  }
+
+  buildBrandCatalogSections();
+  applyFilters();
+
+  document.querySelectorAll('[data-filter-group="catalog"]').forEach(item => {
     item.addEventListener('click', function(event) {
       event.preventDefault();
-      const nextBrand = this.dataset.filterValue;
-      filterBrand(filterState.brand === nextBrand ? 'all' : nextBrand);
+      filterCatalog(this.dataset.filterValue);
     });
   });
 
@@ -1670,9 +1667,6 @@
     filterState.sort = selectedValue;
     applyFilters();
   });
-
-  showAllCatalogSections();
 </script>
 </body>
 </html>
-
