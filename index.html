@@ -408,13 +408,14 @@
       background: white;
       border: 1.5px solid var(--border);
       border-radius: 10px;
-      padding: 22px;
+      padding: 18px;
       text-align: center;
-      font-weight: 700;
-      font-size: 1rem;
-      color: var(--grey);
+      color: var(--dark);
+      min-height: 112px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       transition: all 0.2s;
-      letter-spacing: 0.05em;
     }
     .brand-card:hover {
       border-color: var(--red);
@@ -422,6 +423,14 @@
       transform: translateY(-2px);
       box-shadow: 0 6px 18px rgba(200,16,46,0.10);
     }
+    .brand-card img {
+      max-width: 100%;
+      max-height: 72px;
+      object-fit: contain;
+      display: block;
+      transition: transform 0.2s;
+    }
+    .brand-card:hover img { transform: scale(1.04); }
 
     /* ── TESTIMONIALS ── */
     .testimonials-grid {
@@ -685,7 +694,7 @@
     <span>
       📞 <a href="tel:+919821258991">+91 98212 58991</a>
       &nbsp;|&nbsp;
-      ✉️ <a href="/cdn-cgi/l/email-protection#b0d9ded6dff0c3c7d1d3dfd5dcd5d3c4c2d9d3d1dcc39ed3dfdd"><span class="__cf_email__" data-cfemail="442d2a222b04373325272b2128212730362d272528376a272b29">[email&#160;protected]</span></a>
+      ✉️ <a href="mailto:info.swanaco@gmail.com">info.swanaco@gmail.com</a>
     </span>
   </div>
 </div>
@@ -889,18 +898,18 @@
     <h2 class="section-title">Top Brands,<br>Best Prices</h2>
     <p class="section-desc">We stock products from India's and the world's most trusted electrical brands.</p>
     <div class="brands-grid fade-in">
-      <div class="brand-card">HAVELLS</div>
-      <div class="brand-card">POLYCAB</div>
-      <div class="brand-card">SCHNEIDER</div>
-      <div class="brand-card">L&T</div>
-      <div class="brand-card">FINOLEX</div>
-      <div class="brand-card">CROMPTON</div>
-      <div class="brand-card">SIEMENS</div>
-      <div class="brand-card">ABB</div>
-      <div class="brand-card">ORIENT</div>
-      <div class="brand-card">PHILIPS</div>
-      <div class="brand-card">LEGRAND</div>
-      <div class="brand-card">ANCHOR</div>
+      <div class="brand-card"><img src="havells-logo.webp" alt="Havells logo" loading="lazy"/></div>
+      <div class="brand-card"><img src="polycab-logo.jpg" alt="Polycab logo" loading="lazy"/></div>
+      <div class="brand-card"><img src="schneider.png.png" alt="Schneider Electric logo" loading="lazy"/></div>
+      <div class="brand-card"><img src="l&t-logo.png" alt="L&T logo" loading="lazy"/></div>
+      <div class="brand-card"><img src="KEI.NS_logo.png" alt="KEI logo" loading="lazy"/></div>
+      <div class="brand-card"><img src="Crompton Greaves Consumer Electricals Limited Logo.jpg" alt="Crompton logo" loading="lazy"/></div>
+      <div class="brand-card"><img src="seimens.png.png" alt="Siemens logo" loading="lazy"/></div>
+      <div class="brand-card"><img src="abb.png.png" alt="ABB logo" loading="lazy"/></div>
+      <div class="brand-card"><img src="honeywell.png.png" alt="Honeywell logo" loading="lazy"/></div>
+      <div class="brand-card"><img src="philips.png.png" alt="Philips logo" loading="lazy"/></div>
+      <div class="brand-card"><img src="legrand_logo.png" alt="Legrand logo" loading="lazy"/></div>
+      <div class="brand-card"><img src="anchor.png.png" alt="Anchor logo" loading="lazy"/></div>
     </div>
   </div>
 </section>
@@ -968,7 +977,7 @@
             <div style="width:44px;height:44px;background:var(--red);border-radius:10px;display:flex;align-items:center;justify-content:center;color:white;font-size:1.2rem;flex-shrink:0;">✉️</div>
             <div>
               <div style="font-weight:700;font-size:0.9rem;">Email Us</div>
-              <div style="color:var(--grey);font-size:0.85rem;">info@swacoelectricals.com</div>
+              <div style="color:var(--grey);font-size:0.85rem;">info.swanaco@gmail.com</div>
             </div>
           </div>
           <div style="display:flex;align-items:center;gap:14px;">
@@ -1078,7 +1087,7 @@
       </div>
       <div class="footer-contact-item">
         <span class="footer-contact-icon">✉️</span>
-        <span>info@swacoelectricals.com</span>
+        <span>info.swanaco@gmail.com</span>
       </div>
       <div class="footer-contact-item">
         <span class="footer-contact-icon">🕐</span>
