@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Electrical cable product</title>
+  <desc id="desc">A simple illustration of a coiled electrical cable.</desc>
+  <rect width="800" height="600" fill="#f8f8f8"/>
+  <ellipse cx="400" cy="430" rx="230" ry="42" fill="#dedede"/>
+  <path d="M188 330c0-116 96-188 212-188s212 72 212 188-96 188-212 188-212-72-212-188Z" fill="none" stroke="#c8102e" stroke-width="34"/>
+  <path d="M226 330c0-91 76-150 174-150s174 59 174 150-76 150-174 150-174-59-174-150Z" fill="none" stroke="#7f0b1d" stroke-width="18"/>
+  <path d="M570 330c0 84 58 106 111 106" fill="none" stroke="#c8102e" stroke-linecap="round" stroke-width="34"/>
+  <rect x="675" y="407" width="54" height="45" rx="6" fill="#555"/>
+</svg>
